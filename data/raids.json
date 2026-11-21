@@ -6563,9 +6563,10 @@
       {
         "id": "68243",
         "icon": "https://spells.eqresource.com/spellicons/8Single0.jpe",
-        "effect": "Decrease Current Hit Points by 195000 per Tick",
+        "effect": "Decrease Current Hit Points by 295000",
         "url": "https://spells.eqresource.com/spells.php?id=68243&source=beta",
         "slots": [
+          "Decrease Current Hit Points by 295000",
           "Decrease Current Hit Points by 195000 per Tick"
         ],
         "details": [
@@ -6621,12 +6622,12 @@
       },
       {
         "id": "74960",
-        "icon": "https://spells.eqresource.com/spellicons/-1Single0.jpe",
-        "effect": "Summon Pet:",
+        "icon": "https://spells.eqresource.com/spellicons/8Single0.jpe",
+        "effect": "Decrease Current Hit Points by 185313",
         "url": "https://spells.eqresource.com/spells.php?id=74960&source=beta",
         "slots": [
-          "Summon Pet:",
-          "Decrease Current Hit Points by 85313"
+          "Decrease Current Hit Points by 185313",
+          "Decrease Current Hit Points by 85313 per Tick"
         ],
         "details": [
           {
@@ -6668,6 +6669,14 @@
           {
             "label": "Spell Type",
             "value": "Detrimental - Resist: Unresistable"
+          },
+          {
+            "label": "Dispellable",
+            "value": "Yes"
+          },
+          {
+            "label": "Focusable",
+            "value": "Yes"
           }
         ]
       }

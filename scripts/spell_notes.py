@@ -98,6 +98,15 @@ SPELL_CORRECTIONS = [
         "note": "linked on the spawn line",
     },
     {
+        "raid": "chronicles",
+        "heading": "Paper Cyclones",
+        "kind": "bullet_spell",
+        "prefix": "Relatively low health adds that explode",
+        "spell": "Discordant Text",
+        "spell_id": "75000",
+        "note": "linked on the explode-when-killed bullet",
+    },
+    {
         "raid": "vazaelle",
         "heading": "Silencing Mist",
         "kind": "child_spell",

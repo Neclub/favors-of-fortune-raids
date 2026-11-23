@@ -26,6 +26,11 @@ Stinking Miasma on Harvester's Gravestone.
 Stinking Miasma:
 https://spells.eqresource.com/spells.php?id=75061&source=beta
 
+Paper Cyclones explode with Discordant Text.
+
+Discordant Text:
+https://spells.eqresource.com/spells.php?id=75000&source=beta
+
 Remove:
 48040 — Cast on Skill Use: Vita Anuimis Proc (5)
 48039 — Cast on Skill Use: Vis Percussio Proc (5)

@@ -2874,6 +2874,71 @@
         ]
       }
     ],
+    "Discordant Text": [
+      {
+        "id": "75000",
+        "icon": "https://spells.eqresource.com/spellicons/1342Caster%20AE0.jpe",
+        "effect": "Decrease Current Hit Points by 850000",
+        "url": "https://spells.eqresource.com/spells.php?id=75000&source=beta",
+        "slots": [
+          "Decrease Current Hit Points by 850000"
+        ],
+        "details": [
+          {
+            "label": "Land on You",
+            "value": "Discordant energy reverberates through you."
+          },
+          {
+            "label": "Mana",
+            "value": "0"
+          },
+          {
+            "label": "Casting Time",
+            "value": "Instant"
+          },
+          {
+            "label": "Duration",
+            "value": "Instant"
+          },
+          {
+            "label": "Skill",
+            "value": "Melee"
+          },
+          {
+            "label": "Target",
+            "value": "Caster AE"
+          },
+          {
+            "label": "Range",
+            "value": "1000"
+          },
+          {
+            "label": "AE Range",
+            "value": "1000"
+          },
+          {
+            "label": "Spell Type",
+            "value": "Detrimental - Resist: Magic -10000"
+          },
+          {
+            "label": "Dispellable",
+            "value": "No"
+          },
+          {
+            "label": "Focusable",
+            "value": "Yes"
+          },
+          {
+            "label": "Interruptible",
+            "value": "No"
+          },
+          {
+            "label": "Restriction",
+            "value": "Beta Only"
+          }
+        ]
+      }
+    ],
     "Discordant Melody": [
       {
         "id": "75173",
@@ -13837,7 +13902,7 @@
                     },
                     {
                       "text": "Relatively low health adds that explode, dealing damage to the raid, when killed",
-                      "spell": "",
+                      "spell": "Discordant Text",
                       "children": []
                     },
                     {

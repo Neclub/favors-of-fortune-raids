@@ -2931,10 +2931,6 @@
           {
             "label": "Interruptible",
             "value": "No"
-          },
-          {
-            "label": "Restriction",
-            "value": "Beta Only"
           }
         ]
       }

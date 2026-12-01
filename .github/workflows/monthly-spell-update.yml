@@ -1,0 +1,62 @@
+﻿name: Live spell update on patch
+
+on:
+  schedule:
+    # Every day at 15:00 UTC. Only runs the update when the live spell files changed.
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  spells:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install openpyxl python-docx
+
+      - name: Limit the schedule to 2027
+        id: gate
+        run: |
+          year="$(date -u +%Y)"
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$year" = "2027" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping. The spell update only runs during 2027."
+          fi
+
+      - name: Check the live spell files for a patch
+        id: check
+        if: steps.gate.outputs.run == 'true'
+        env:
+          CANDIDATE: ${{ runner.temp }}/patch_state.json
+        run: python scripts/check_patch.py --candidate "$CANDIDATE"
+
+      - name: Update live spell data
+        id: update
+        if: steps.gate.outputs.run == 'true' && (steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
+        run: python scripts/AuditAndAmend.py --spells-only --publish
+
+      - name: Save the checked spell file version
+        if: steps.update.outcome == 'success'
+        env:
+          CANDIDATE: ${{ runner.temp }}/patch_state.json
+        run: |
+          cp "$CANDIDATE" data/patch_state.json
+          git config user.name "Neclub"
+          git config user.email "18217817+Neclub@users.noreply.github.com"
+          git add data/patch_state.json
+          if git diff --cached --quiet; then
+            echo "Spell file version unchanged."
+          else
+            git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Record the live spell file version after the update."
+            git push origin HEAD
+          fi

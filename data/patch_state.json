@@ -1,0 +1,22 @@
+{
+  "fingerprint": "2ef61d6f089c9813806731cf770ea7841168b3f2ad141e47632118e11f9b0d1a",
+  "files": [
+    {
+      "name": "spells_us.txt",
+      "path": "34/abd/7a5e56f5001eb30736753ba09430a3bcebb"
+    },
+    {
+      "name": "spells_us_str.txt",
+      "path": "9b/c50/808019c9bacddec34f5f2e3d9228801cc0e"
+    },
+    {
+      "name": "dbstr_us.txt",
+      "path": "a6/caf/dd5606daaccffeed063cefb03b4ceac5815"
+    },
+    {
+      "name": "SpellStackingGroups.txt",
+      "path": "d0/98e/c9093e6ea0cb48a0f2b99256bf838c2b5a1"
+    }
+  ],
+  "checked_at": "2026-12-01T21:59:12+00:00"
+}

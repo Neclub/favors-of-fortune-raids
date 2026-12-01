@@ -1,4 +1,8 @@
-"""Check staff forum posts and live spell files, then update the site."""
+"""Check staff forum posts and live spell files, then update the site.
+
+--spells-only  Update live spell data and leave the forum writeups unchanged.
+--publish      Commit and push when something changed, without asking.
+"""
 
 import configparser
 import difflib
@@ -1432,13 +1436,18 @@ def publish():
     return 0
 
 
-def audit(session):
+def audit(session, spells_only=False, publish_changes=False):
     started = datetime.now().strftime("%Y-%m-%d %H:%M")
     log = [f"AuditAndAmend {started}", ""]
     console("Backing up the current site...")
     backup = backup_site()
     data = load_raids()
-    names, forum_changes, staff_notes = audit_forums(session, data, log)
+    if spells_only:
+        log.append("Forum posts")
+        log.append("  Skipped. This run updates live spell data only.")
+        names, forum_changes, staff_notes = [], 0, []
+    else:
+        names, forum_changes, staff_notes = audit_forums(session, data, log)
     spell_changes = audit_spells(session, data, names, log, staff_notes)
     changed = bool(forum_changes or spell_changes)
     log.append("")
@@ -1451,8 +1460,9 @@ def audit(session):
         console("Updating the Word writeup...")
         sync_word()
         log.append("Updated the webpage data, spreadsheet, and Word writeup.")
-        log.append(f"Backup: {backup}")
-        log.append("Run RestoreBackup.bat to put the site back to this backup.")
+        if not publish_changes:
+            log.append(f"Backup: {backup}")
+            log.append("Run RestoreBackup.bat to put the site back to this backup.")
     else:
         shutil.rmtree(backup, ignore_errors=True)
         log.append("No changes. The webpage and spreadsheet were left as they were.")
@@ -1460,9 +1470,9 @@ def audit(session):
     console("")
     console("\n".join(log))
     console(f"\nLog: {path}")
-    if changed and ask_yes("Publish these changes to GitHub? (Y/N) "):
-        publish()
-    elif changed:
+    if changed and (publish_changes or ask_yes("Publish these changes to GitHub? (Y/N) ")):
+        return publish()
+    if changed:
         console("The changes are saved on this computer. They were not published.")
         console(f"Backup: {backup}")
         console("Run RestoreBackup.bat to put the site back.")
@@ -1645,28 +1655,36 @@ def restore_main():
 def main():
     if "--restore" in sys.argv:
         return restore_main()
+    spells_only = "--spells-only" in sys.argv
+    publish_changes = "--publish" in sys.argv
     profile = firefox_profile()
+    cookies = []
     if not profile:
-        return stop([
-            "Firefox does not have a saved login to read.",
-            "Sign in with Firefox and choose to stay logged in, then run AuditAndAmend again.",
-        ])
+        if not spells_only:
+            return stop([
+                "Firefox does not have a saved login to read.",
+                "Sign in with Firefox and choose to stay logged in, then run AuditAndAmend again.",
+            ])
+    else:
+        try:
+            cookies = load_cookies(profile)
+        except sqlite3.OperationalError:
+            if not spells_only:
+                return stop([
+                    "Firefox's saved login could not be read.",
+                    "Close Firefox, then run AuditAndAmend again.",
+                ])
+            console("Firefox's saved login could not be read. Live spell files will still be checked.")
+    if not spells_only:
+        forum_login = any("everquest.com" in cookie["host"] for cookie in cookies)
+        spell_login = any("eqresource.com" in cookie["host"] for cookie in cookies)
+        if not forum_login and not spell_login:
+            return stop([
+                "Firefox has no saved login for the EverQuest forums or EQResource.",
+                "Sign in with Firefox and choose to stay logged in, then run AuditAndAmend again.",
+            ])
     try:
-        cookies = load_cookies(profile)
-    except sqlite3.OperationalError:
-        return stop([
-            "Firefox's saved login could not be read.",
-            "Close Firefox, then run AuditAndAmend again.",
-        ])
-    forum_login = any("everquest.com" in cookie["host"] for cookie in cookies)
-    spell_login = any("eqresource.com" in cookie["host"] for cookie in cookies)
-    if not forum_login and not spell_login:
-        return stop([
-            "Firefox has no saved login for the EverQuest forums or EQResource.",
-            "Sign in with Firefox and choose to stay logged in, then run AuditAndAmend again.",
-        ])
-    try:
-        return audit(Session(cookies))
+        return audit(Session(cookies), spells_only=spells_only, publish_changes=publish_changes)
     except Exception as exc:
         console(f"AuditAndAmend failed: {exc}")
         return 1

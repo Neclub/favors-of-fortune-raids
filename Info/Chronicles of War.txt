@@ -1,35 +1,35 @@
 Spite of Meldrath was previously listed as "Spite" (typo).
 
 Spite of Meldrath:
-https://spells.eqresource.com/spells.php?id=75015&source=beta
+https://spells.eqresource.com/spells.php?id=75015&source=live
 
 Spite of Meldrath Effect:
-https://spells.eqresource.com/spells.php?id=75016&source=beta
+https://spells.eqresource.com/spells.php?id=75016&source=live
 
 Tick-Tock Bomb uses Tick-Tock Explosion.
 
 Tick-Tock Explosion:
-https://spells.eqresource.com/spells.php?id=75017&source=beta
-https://spells.eqresource.com/spells.php?id=75018&source=beta
-https://spells.eqresource.com/spells.php?id=75019&source=beta
+https://spells.eqresource.com/spells.php?id=75017&source=live
+https://spells.eqresource.com/spells.php?id=75018&source=live
+https://spells.eqresource.com/spells.php?id=75019&source=live
 
 Self-Immolation IDs stay on the bullets, not the heading.
 
 Self-Immolation:
-https://spells.eqresource.com/spells.php?id=75009&source=beta
+https://spells.eqresource.com/spells.php?id=75009&source=live
 
 Self-Immolation Effect:
-https://spells.eqresource.com/spells.php?id=75010&source=beta
+https://spells.eqresource.com/spells.php?id=75010&source=live
 
 Stinking Miasma on Harvester's Gravestone.
 
 Stinking Miasma:
-https://spells.eqresource.com/spells.php?id=75061&source=beta
+https://spells.eqresource.com/spells.php?id=75061&source=live
 
 Paper Cyclones explode with Discordant Text.
 
 Discordant Text:
-https://spells.eqresource.com/spells.php?id=75000&source=beta
+https://spells.eqresource.com/spells.php?id=75000&source=live
 
 Remove:
 48040 — Cast on Skill Use: Vita Anuimis Proc (5)

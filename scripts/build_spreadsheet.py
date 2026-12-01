@@ -222,7 +222,8 @@ def detail_value(match, label):
     return values[0] if values else ""
 
 
-def main():
+def build():
+    """Build the raid-spell workbook from website spell data."""
     data = json.loads(RAIDS.read_text(encoding="utf-8"))
     pages = load_pages()
     book = Workbook()
@@ -269,7 +270,7 @@ def main():
                         fields["wear"],
                     ])
                     id_cell = sheet.cell(sheet.max_row, 2)
-                    id_cell.hyperlink = f"https://spells.eqresource.com/spells.php?id={match['id']}&source=beta"
+                    id_cell.hyperlink = f"https://spells.eqresource.com/spells.php?id={match['id']}&source=live"
                     id_cell.font = link_font
             widths = [28, 12, 62, 18, 14, 55, 55, 40]
             for column, width in enumerate(widths, start=1):
@@ -310,7 +311,11 @@ def main():
             sheet.print_title_rows = "1:1"
             sheet.sheet_view.showGridLines = False
             sheet.sheet_view.zoomScale = 110
+    return book
 
+
+def main():
+    book = build()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     book.save(OUT)
     print(f"wrote {OUT}")

@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INFO = ROOT / "Info"
 
-# Note files that list site spell names and EQResource beta URLs.
+# Note files that list site spell names and EQResource live URLs.
 NOTE_FILES = [
     INFO / "Scorn, Queen of Thorns.txt",
     INFO / "Chronicles of War.txt",
@@ -154,7 +154,7 @@ SPELL_CORRECTIONS = [
 ]
 
 SPELL_URL = re.compile(
-    r"https?://spells\.eqresource\.com/spells\.php\?id=(\d+)(?:&source=beta)?",
+    r"https?://spells\.eqresource\.com/spells\.php\?id=(\d+)(?:&source=(?:live|beta))?",
     re.I,
 )
 # "Spell Name:" or bare "Spell Name" (Siren sisters notes omit the colon).

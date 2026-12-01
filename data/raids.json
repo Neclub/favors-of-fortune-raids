@@ -6,7 +6,7 @@
         "id": "68238",
         "icon": "https://spells.eqresource.com/spellicons/203Single0.jpe",
         "effect": "Decrease Current Hit Points by 650000",
-        "url": "https://spells.eqresource.com/spells.php?id=68238&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68238&source=live",
         "slots": [
           "Decrease Current Hit Points by 650000",
           "Stun for 1.5s"
@@ -66,7 +66,7 @@
         "id": "74956",
         "icon": "https://spells.eqresource.com/spellicons/-1Single0.jpe",
         "effect": "Decrease Current Hit Points by 341250",
-        "url": "https://spells.eqresource.com/spells.php?id=74956&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74956&source=live",
         "slots": [
           "Decrease Current Hit Points by 341250",
           "Stun for 1.5s"
@@ -128,7 +128,7 @@
         "id": "75111",
         "icon": "https://spells.eqresource.com/spellicons/1927Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 775500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75111&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75111&source=live",
         "slots": [
           "Decrease Current Hit Points by 775500 per Tick"
         ],
@@ -201,7 +201,7 @@
         "id": "68242",
         "icon": "https://spells.eqresource.com/spellicons/215Single0.jpe",
         "effect": "Decrease Current Hit Points by 9000000000",
-        "url": "https://spells.eqresource.com/spells.php?id=68242&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68242&source=live",
         "slots": [
           "Decrease Current Hit Points by 9000000000"
         ],
@@ -252,7 +252,7 @@
         "id": "74959",
         "icon": "https://spells.eqresource.com/spellicons/-1Single0.jpe",
         "effect": "Decrease Current Hit Points by 9000000000",
-        "url": "https://spells.eqresource.com/spells.php?id=74959&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74959&source=live",
         "slots": [
           "Decrease Current Hit Points by 9000000000"
         ],
@@ -305,7 +305,7 @@
         "id": "75147",
         "icon": "https://spells.eqresource.com/spellicons/900Single0.jpe",
         "effect": "Decrease Hit Damage by 30% (v185)",
-        "url": "https://spells.eqresource.com/spells.php?id=75147&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75147&source=live",
         "slots": [
           "Decrease Hit Damage by 30% (v185)",
           "Decrease Spell Damage by 1% to 30% (v124, Before DoT Crit, After DD Crit)",
@@ -373,7 +373,7 @@
         "id": "75148",
         "icon": "https://spells.eqresource.com/spellicons/901Single0.jpe",
         "effect": "Decrease Hit Damage by 30% (v185)",
-        "url": "https://spells.eqresource.com/spells.php?id=75148&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75148&source=live",
         "slots": [
           "Decrease Hit Damage by 30% (v185)",
           "Decrease Spell Damage by 1% to 30% (v124, Before DoT Crit, After DD Crit)",
@@ -441,7 +441,7 @@
         "id": "49945",
         "icon": "https://spells.eqresource.com/spellicons/161Directional%20AE0.jpe",
         "effect": "Melee Attack for 79100 with 10000% Accuracy Mod",
-        "url": "https://spells.eqresource.com/spells.php?id=49945&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=49945&source=live",
         "slots": [
           "Melee Attack for 79100 with 10000% Accuracy Mod"
         ],
@@ -488,7 +488,7 @@
         "id": "68236",
         "icon": "https://spells.eqresource.com/spellicons/174Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 1300000",
-        "url": "https://spells.eqresource.com/spells.php?id=68236&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68236&source=live",
         "slots": [
           "Decrease Current Hit Points by 1300000"
         ],
@@ -543,7 +543,7 @@
         "id": "74954",
         "icon": "https://spells.eqresource.com/spellicons/-1Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 682500",
-        "url": "https://spells.eqresource.com/spells.php?id=74954&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74954&source=live",
         "slots": [
           "Decrease Current Hit Points by 682500"
         ],
@@ -600,7 +600,7 @@
         "id": "75129",
         "icon": "https://spells.eqresource.com/spellicons/945Single0.jpe",
         "effect": "Decrease Current Hit Points by 75500",
-        "url": "https://spells.eqresource.com/spells.php?id=75129&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75129&source=live",
         "slots": [
           "Decrease Current Hit Points by 75500"
         ],
@@ -651,7 +651,7 @@
         "id": "75130",
         "icon": "https://spells.eqresource.com/spellicons/945Single0.jpe",
         "effect": "Decrease Current Hit Points by 850500",
-        "url": "https://spells.eqresource.com/spells.php?id=75130&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75130&source=live",
         "slots": [
           "Decrease Current Hit Points by 850500",
           "Fling"
@@ -717,7 +717,7 @@
         "id": "68258",
         "icon": "https://spells.eqresource.com/spellicons/139Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 195000",
-        "url": "https://spells.eqresource.com/spells.php?id=68258&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68258&source=live",
         "slots": [
           "Decrease Current Hit Points by 195000",
           "Decrease Melee Haste by 40%",
@@ -786,7 +786,7 @@
         "id": "68259",
         "icon": "https://spells.eqresource.com/spellicons/51Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 148908",
-        "url": "https://spells.eqresource.com/spells.php?id=68259&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68259&source=live",
         "slots": [
           "Decrease Current Hit Points by 148908",
           "Stun for 1.5s up to Level 200"
@@ -846,7 +846,7 @@
         "id": "68260",
         "icon": "https://spells.eqresource.com/spellicons/41Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 83672 per Tick (Disease 165)",
-        "url": "https://spells.eqresource.com/spells.php?id=68260&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68260&source=live",
         "slots": [
           "Decrease Current Hit Points by 83672 per Tick",
           "Decrease Armor Class by 265 to 350, Based on Class",
@@ -916,7 +916,7 @@
         "id": "68261",
         "icon": "https://spells.eqresource.com/spellicons/42Single0.jpe",
         "effect": "Inhibit Spell Casting (Spell Silence)",
-        "url": "https://spells.eqresource.com/spells.php?id=68261&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68261&source=live",
         "slots": [
           "Inhibit Spell Casting (Spell Silence)",
           "Melee and Skill Silence"
@@ -980,7 +980,7 @@
         "id": "68262",
         "icon": "https://spells.eqresource.com/spellicons/209Target%20AE0.jpe",
         "effect": "Decrease Spell Haste by 30%",
-        "url": "https://spells.eqresource.com/spells.php?id=68262&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68262&source=live",
         "slots": [
           "Decrease Spell Haste by 30%",
           "Limit Type: Exclude Combat Skills",
@@ -1051,7 +1051,7 @@
         "id": "75133",
         "icon": "https://spells.eqresource.com/spellicons/1298Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 675500",
-        "url": "https://spells.eqresource.com/spells.php?id=75133&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75133&source=live",
         "slots": [
           "Decrease Current Hit Points by 675500",
           "Increase Poison Counter by 90",
@@ -1127,7 +1127,7 @@
         "id": "75171",
         "icon": "https://spells.eqresource.com/spellicons/1343Single0.jpe",
         "effect": "Decrease Current Hit Points by 660660",
-        "url": "https://spells.eqresource.com/spells.php?id=75171&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75171&source=live",
         "slots": [
           "Decrease Current Hit Points by 660660",
           "Stun for 4s"
@@ -1189,7 +1189,7 @@
         "id": "75126",
         "icon": "https://spells.eqresource.com/spellicons/432Single0.jpe",
         "effect": "Decrease Current Hit Points by 450500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75126&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75126&source=live",
         "slots": [
           "Decrease Current Hit Points by 450500 per Tick",
           "Cast on Duration Fade: Blacklisted",
@@ -1258,7 +1258,7 @@
         "id": "75127",
         "icon": "https://spells.eqresource.com/spellicons/432Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 525500",
-        "url": "https://spells.eqresource.com/spells.php?id=75127&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75127&source=live",
         "slots": [
           "Decrease Current Hit Points by 525500"
         ],
@@ -1317,7 +1317,7 @@
         "id": "75128",
         "icon": "https://spells.eqresource.com/spellicons/432Single0.jpe",
         "effect": "Decrease Current Hit Points by 4000000000",
-        "url": "https://spells.eqresource.com/spells.php?id=75128&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75128&source=live",
         "slots": [
           "Decrease Current Hit Points by 4000000000"
         ],
@@ -1370,7 +1370,7 @@
         "id": "68237",
         "icon": "https://spells.eqresource.com/spellicons/62Single0.jpe",
         "effect": "Decrease Armor Class by 994 to 1313, Based on Class",
-        "url": "https://spells.eqresource.com/spells.php?id=68237&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68237&source=live",
         "slots": [
           "Decrease Armor Class by 994 to 1313, Based on Class"
         ],
@@ -1433,7 +1433,7 @@
         "id": "74955",
         "icon": "https://spells.eqresource.com/spellicons/62Single0.jpe",
         "effect": "Decrease Armor Class by 166 to 219, Based on Class",
-        "url": "https://spells.eqresource.com/spells.php?id=74955&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74955&source=live",
         "slots": [
           "Decrease Armor Class by 166 to 219, Based on Class"
         ],
@@ -1498,7 +1498,7 @@
         "id": "75192",
         "icon": "https://spells.eqresource.com/spellicons/1740Single0.jpe",
         "effect": "Increase Damage Shield by 5525",
-        "url": "https://spells.eqresource.com/spells.php?id=75192&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75192&source=live",
         "slots": [
           "Increase Damage Shield by 5525",
           "Increase Chance to Reflect Spell by 18% for 45% Base Damage"
@@ -1564,7 +1564,7 @@
         "id": "75189",
         "icon": "https://spells.eqresource.com/spellicons/997Single0.jpe",
         "effect": "Decrease Movement Speed by 250%",
-        "url": "https://spells.eqresource.com/spells.php?id=75189&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75189&source=live",
         "slots": [
           "Decrease Movement Speed by 250%"
         ],
@@ -1629,7 +1629,7 @@
         "id": "75177",
         "icon": "https://spells.eqresource.com/spellicons/695Single0.jpe",
         "effect": "Decrease Current Hit Points by 660660 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75177&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75177&source=live",
         "slots": [
           "Decrease Current Hit Points by 660660 per Tick",
           "Decrease Movement Speed by 180%"
@@ -1699,7 +1699,7 @@
         "id": "75036",
         "icon": "https://spells.eqresource.com/spellicons/161Single0.jpe",
         "effect": "Decrease Current Hit Points by 550500",
-        "url": "https://spells.eqresource.com/spells.php?id=75036&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75036&source=live",
         "slots": [
           "Decrease Current Hit Points by 550500",
           "Decrease Current Mana by 3510 (v417)"
@@ -1757,7 +1757,7 @@
         "id": "75030",
         "icon": "https://spells.eqresource.com/spellicons/161Single0.jpe",
         "effect": "Decrease Current Hit Points by 690500",
-        "url": "https://spells.eqresource.com/spells.php?id=75030&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75030&source=live",
         "slots": [
           "Decrease Current Hit Points by 690500",
           "Stun for 1s"
@@ -1809,7 +1809,7 @@
         "id": "75035",
         "icon": "https://spells.eqresource.com/spellicons/161Single0.jpe",
         "effect": "Decrease Current Hit Points by 550500",
-        "url": "https://spells.eqresource.com/spells.php?id=75035&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75035&source=live",
         "slots": [
           "Decrease Current Hit Points by 550500",
           "Stun for 1s"
@@ -1867,7 +1867,7 @@
         "id": "75200",
         "icon": "https://spells.eqresource.com/spellicons/115Target%20AE0.jpe",
         "effect": "Charm up to Level 300",
-        "url": "https://spells.eqresource.com/spells.php?id=75200&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75200&source=live",
         "slots": [
           "Charm up to Level 300",
           "Decrease Chance of Charm Breaking by 50%"
@@ -1937,7 +1937,7 @@
         "id": "68240",
         "icon": "https://spells.eqresource.com/spellicons/145Single0.jpe",
         "effect": "Root",
-        "url": "https://spells.eqresource.com/spells.php?id=68240&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68240&source=live",
         "slots": [
           "Root",
           "Decrease Current Hit Points by 195000 per Tick"
@@ -2001,7 +2001,7 @@
         "id": "74957",
         "icon": "https://spells.eqresource.com/spellicons/145Single0.jpe",
         "effect": "Root",
-        "url": "https://spells.eqresource.com/spells.php?id=74957&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74957&source=live",
         "slots": [
           "Root",
           "Decrease Current Hit Points by 85313 per Tick"
@@ -2067,7 +2067,7 @@
         "id": "75095",
         "icon": "https://spells.eqresource.com/spellicons/786Single0.jpe",
         "effect": "Decrease Current Hit Points by 1000 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75095&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75095&source=live",
         "slots": [
           "Decrease Current Hit Points by 1000 per Tick"
         ],
@@ -2130,7 +2130,7 @@
         "id": "75096",
         "icon": "https://spells.eqresource.com/spellicons/787Single0.jpe",
         "effect": "Decrease Current Hit Points by 1000 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75096&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75096&source=live",
         "slots": [
           "Decrease Current Hit Points by 1000 per Tick"
         ],
@@ -2193,7 +2193,7 @@
         "id": "75097",
         "icon": "https://spells.eqresource.com/spellicons/788Single0.jpe",
         "effect": "Decrease Current Hit Points by 1000 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75097&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75097&source=live",
         "slots": [
           "Decrease Current Hit Points by 1000 per Tick"
         ],
@@ -2256,7 +2256,7 @@
         "id": "75098",
         "icon": "https://spells.eqresource.com/spellicons/789Single0.jpe",
         "effect": "Decrease Current Hit Points by 1000 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75098&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75098&source=live",
         "slots": [
           "Decrease Current Hit Points by 1000 per Tick"
         ],
@@ -2319,7 +2319,7 @@
         "id": "75099",
         "icon": "https://spells.eqresource.com/spellicons/790Single0.jpe",
         "effect": "Decrease Current Hit Points by 1000 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75099&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75099&source=live",
         "slots": [
           "Decrease Current Hit Points by 1000 per Tick",
           "Charm up to Level 300"
@@ -2385,7 +2385,7 @@
         "id": "75082",
         "icon": "https://spells.eqresource.com/spellicons/909Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 850000 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75082&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75082&source=live",
         "slots": [
           "Decrease Current Hit Points by 850000 per Tick",
           "Decrease Movement Speed by 50%"
@@ -2455,7 +2455,7 @@
         "id": "75157",
         "icon": "https://spells.eqresource.com/spellicons/1168Single0.jpe",
         "effect": "Decrease Current Hit Points by 500500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75157&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75157&source=live",
         "slots": [
           "Decrease Current Hit Points by 500500 per Tick",
           "Decrease Movement Speed by 25%"
@@ -2521,7 +2521,7 @@
         "id": "75167",
         "icon": "https://spells.eqresource.com/spellicons/95Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 275275",
-        "url": "https://spells.eqresource.com/spells.php?id=75167&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75167&source=live",
         "slots": [
           "Decrease Current Hit Points by 275275"
         ],
@@ -2580,7 +2580,7 @@
         "id": "75168",
         "icon": "https://spells.eqresource.com/spellicons/95Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 550550",
-        "url": "https://spells.eqresource.com/spells.php?id=75168&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75168&source=live",
         "slots": [
           "Decrease Current Hit Points by 550550"
         ],
@@ -2639,7 +2639,7 @@
         "id": "75169",
         "icon": "https://spells.eqresource.com/spellicons/95Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750750",
-        "url": "https://spells.eqresource.com/spells.php?id=75169&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75169&source=live",
         "slots": [
           "Decrease Current Hit Points by 750750"
         ],
@@ -2698,7 +2698,7 @@
         "id": "75170",
         "icon": "https://spells.eqresource.com/spellicons/95Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750750",
-        "url": "https://spells.eqresource.com/spells.php?id=75170&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75170&source=live",
         "slots": [
           "Decrease Current Hit Points by 750750",
           "Stun for 8s"
@@ -2764,7 +2764,7 @@
         "id": "75014",
         "icon": "https://spells.eqresource.com/spellicons/43Single0.jpe",
         "effect": "Feign Death (1% Chance)",
-        "url": "https://spells.eqresource.com/spells.php?id=75014&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75014&source=live",
         "slots": [
           "Feign Death (1% Chance)",
           "Decrease Current Hit Points by 4000000000"
@@ -2818,7 +2818,7 @@
         "id": "75025",
         "icon": "https://spells.eqresource.com/spellicons/47Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 750000",
-        "url": "https://spells.eqresource.com/spells.php?id=75025&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75025&source=live",
         "slots": [
           "Decrease Current Hit Points by 750000"
         ],
@@ -2879,7 +2879,7 @@
         "id": "75000",
         "icon": "https://spells.eqresource.com/spellicons/1342Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 850000",
-        "url": "https://spells.eqresource.com/spells.php?id=75000&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75000&source=live",
         "slots": [
           "Decrease Current Hit Points by 850000"
         ],
@@ -2940,7 +2940,7 @@
         "id": "75173",
         "icon": "https://spells.eqresource.com/spellicons/697Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 275275",
-        "url": "https://spells.eqresource.com/spells.php?id=75173&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75173&source=live",
         "slots": [
           "Decrease Current Hit Points by 275275"
         ],
@@ -2999,7 +2999,7 @@
         "id": "75174",
         "icon": "https://spells.eqresource.com/spellicons/697Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 550550",
-        "url": "https://spells.eqresource.com/spells.php?id=75174&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75174&source=live",
         "slots": [
           "Decrease Current Hit Points by 550550"
         ],
@@ -3058,7 +3058,7 @@
         "id": "75175",
         "icon": "https://spells.eqresource.com/spellicons/697Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750750",
-        "url": "https://spells.eqresource.com/spells.php?id=75175&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75175&source=live",
         "slots": [
           "Decrease Current Hit Points by 750750"
         ],
@@ -3117,7 +3117,7 @@
         "id": "75176",
         "icon": "https://spells.eqresource.com/spellicons/697Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 650650",
-        "url": "https://spells.eqresource.com/spells.php?id=75176&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75176&source=live",
         "slots": [
           "Decrease Current Hit Points by 650650",
           "Decrease Current Hit Points by 325000 per Tick",
@@ -3192,7 +3192,7 @@
         "id": "68265",
         "icon": "https://spells.eqresource.com/spellicons/167Single0.jpe",
         "effect": "Decrease Current Hit Points by 9000000000",
-        "url": "https://spells.eqresource.com/spells.php?id=68265&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68265&source=live",
         "slots": [
           "Decrease Current Hit Points by 9000000000"
         ],
@@ -3245,7 +3245,7 @@
         "id": "75186",
         "icon": "https://spells.eqresource.com/spellicons/1085Single0.jpe",
         "effect": "Decrease Spell Damage by 1% to 20% (v124, Before DoT Crit, After DD Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75186&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75186&source=live",
         "slots": [
           "Decrease Spell Damage by 1% to 20% (v124, Before DoT Crit, After DD Crit)",
           "Decrease Hit Damage by 20% (v185)"
@@ -3311,7 +3311,7 @@
         "id": "75107",
         "icon": "https://spells.eqresource.com/spellicons/937Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 650500",
-        "url": "https://spells.eqresource.com/spells.php?id=75107&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75107&source=live",
         "slots": [
           "Decrease Current Hit Points by 650500",
           "Fling"
@@ -3379,7 +3379,7 @@
         "id": "75108",
         "icon": "https://spells.eqresource.com/spellicons/936Single0.jpe",
         "effect": "Decrease Armor Class by 994 to 1313, Based on Class",
-        "url": "https://spells.eqresource.com/spells.php?id=75108&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75108&source=live",
         "slots": [
           "Decrease Armor Class by 994 to 1313, Based on Class"
         ],
@@ -3442,7 +3442,7 @@
         "id": "75109",
         "icon": "https://spells.eqresource.com/spellicons/936Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 875500",
-        "url": "https://spells.eqresource.com/spells.php?id=75109&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75109&source=live",
         "slots": [
           "Decrease Current Hit Points by 875500",
           "Fling",
@@ -3513,7 +3513,7 @@
         "id": "75166",
         "icon": "https://spells.eqresource.com/spellicons/1342Single0.jpe",
         "effect": "Decrease Spell and DoT Damage Taken by 1% to 50% (v483, After Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75166&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75166&source=live",
         "slots": [
           "Decrease Spell and DoT Damage Taken by 1% to 50% (v483, After Crit)",
           "Limit Spells: Shrill Chorus I",
@@ -3580,7 +3580,7 @@
         "id": "68247",
         "icon": "https://spells.eqresource.com/spellicons/14Caster%20PB0.jpe",
         "effect": "Cast on Duration Fade: Doom of the Blacksmith",
-        "url": "https://spells.eqresource.com/spells.php?id=68247&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68247&source=live",
         "slots": [
           "Cast on Duration Fade: Doom of the Blacksmith",
           "Increase Curse Counter by 99",
@@ -3660,7 +3660,7 @@
         "id": "68239",
         "icon": "https://spells.eqresource.com/spellicons/98Self0.jpe",
         "effect": "Absorb Spell Damage: 50%",
-        "url": "https://spells.eqresource.com/spells.php?id=68239&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68239&source=live",
         "slots": [
           "Absorb Spell Damage: 50%",
           "Absorb Melee Damage: 50%",
@@ -3715,7 +3715,7 @@
         "id": "75122",
         "icon": "https://spells.eqresource.com/spellicons/596Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750750",
-        "url": "https://spells.eqresource.com/spells.php?id=75122&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75122&source=live",
         "slots": [
           "Decrease Current Hit Points by 750750"
         ],
@@ -3776,7 +3776,7 @@
         "id": "75132",
         "icon": "https://spells.eqresource.com/spellicons/1299Single0.jpe",
         "effect": "Increase Poison Counter by 120",
-        "url": "https://spells.eqresource.com/spells.php?id=75132&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75132&source=live",
         "slots": [
           "Increase Poison Counter by 120",
           "Decrease Current Hit Points by 750500 per Tick"
@@ -3846,7 +3846,7 @@
         "id": "75077",
         "icon": "https://spells.eqresource.com/spellicons/921Single0.jpe",
         "effect": "Decrease Healing Taken by 1% to 90% (v393)",
-        "url": "https://spells.eqresource.com/spells.php?id=75077&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75077&source=live",
         "slots": [
           "Decrease Healing Taken by 1% to 90% (v393)",
           "Cast on Limit Match: Transfer In Progress"
@@ -3904,7 +3904,7 @@
         "id": "75100",
         "icon": "https://spells.eqresource.com/spellicons/806Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 800800",
-        "url": "https://spells.eqresource.com/spells.php?id=75100&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75100&source=live",
         "slots": [
           "Decrease Current Hit Points by 800800"
         ],
@@ -3961,7 +3961,7 @@
         "id": "75183",
         "icon": "https://spells.eqresource.com/spellicons/1090Single0.jpe",
         "effect": "Increase Healing by 20% (v125, Before Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75183&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75183&source=live",
         "slots": [
           "Increase Healing by 20% (v125, Before Crit)"
         ],
@@ -4026,7 +4026,7 @@
         "id": "75102",
         "icon": "https://spells.eqresource.com/spellicons/608Single0.jpe",
         "effect": "Root",
-        "url": "https://spells.eqresource.com/spells.php?id=75102&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75102&source=live",
         "slots": [
           "Root",
           "Increase Chance of Root Breaking by 0%"
@@ -4096,7 +4096,7 @@
         "id": "75040",
         "icon": "https://spells.eqresource.com/spellicons/37Single0.jpe",
         "effect": "Gradual Pull to 0 Units Away (Force=110) up to Your Level",
-        "url": "https://spells.eqresource.com/spells.php?id=75040&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75040&source=live",
         "slots": [
           "Gradual Pull to 0 Units Away (Force=110) up to Your Level",
           "Decrease Current Hit Points by 590500 per Tick"
@@ -4154,7 +4154,7 @@
         "id": "68248",
         "icon": "https://spells.eqresource.com/spellicons/187Caster%20PB0.jpe",
         "effect": "Increase Spell Mana Cost by 1% to 30%",
-        "url": "https://spells.eqresource.com/spells.php?id=68248&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68248&source=live",
         "slots": [
           "Increase Spell Mana Cost by 1% to 30%",
           "Decrease Melee Haste by 30% (v371, Incremental)",
@@ -4222,7 +4222,7 @@
         "id": "75038",
         "icon": "https://spells.eqresource.com/spellicons/169Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 575500",
-        "url": "https://spells.eqresource.com/spells.php?id=75038&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75038&source=live",
         "slots": [
           "Decrease Current Hit Points by 575500",
           "Push Back 3 Units and Up 3 Units",
@@ -4289,7 +4289,7 @@
         "id": "75037",
         "icon": "https://spells.eqresource.com/spellicons/54Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 575500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75037&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75037&source=live",
         "slots": [
           "Decrease Current Hit Points by 575500 per Tick",
           "Decrease Movement Speed by 65%"
@@ -4359,7 +4359,7 @@
         "id": "17057",
         "icon": "https://spells.eqresource.com/spellicons/42Single0.jpe",
         "effect": "Decrease Current Hit Points by 7500 (Poison 50); Decrease Current Hit Points by 5000 per Tick (Poison 50)",
-        "url": "https://spells.eqresource.com/spells.php?id=17057&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=17057&source=live",
         "slots": [
           "Decrease Current Hit Points by 7500",
           "Decrease Current Hit Points by 5000 per Tick",
@@ -4438,7 +4438,7 @@
         "id": "75184",
         "icon": "https://spells.eqresource.com/spellicons/780Single0.jpe",
         "effect": "Increase Current Mana by 0.25% of Total Mana per Tick, Max: 0",
-        "url": "https://spells.eqresource.com/spells.php?id=75184&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75184&source=live",
         "slots": [
           "Increase Current Mana by 0.25% of Total Mana per Tick, Max: 0",
           "Increase Current Endurance by 0.25% of Total Endurance per Tick, Max: 0"
@@ -4504,7 +4504,7 @@
         "id": "75074",
         "icon": "https://spells.eqresource.com/spellicons/855Caster%20AE0.jpe",
         "effect": "Decrease Weapon Delay by 33.8%",
-        "url": "https://spells.eqresource.com/spells.php?id=75074&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75074&source=live",
         "slots": [
           "Decrease Weapon Delay by 33.8%",
           "Decrease Cast Time by 2s"
@@ -4578,7 +4578,7 @@
         "id": "75188",
         "icon": "https://spells.eqresource.com/spellicons/877Single0.jpe",
         "effect": "Increase Spell Mana Cost by 25%",
-        "url": "https://spells.eqresource.com/spells.php?id=75188&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75188&source=live",
         "slots": [
           "Increase Spell Mana Cost by 25%"
         ],
@@ -4643,7 +4643,7 @@
         "id": "75043",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 1000",
-        "url": "https://spells.eqresource.com/spells.php?id=75043&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75043&source=live",
         "slots": [
           "Increase Damage Shield by 1000"
         ],
@@ -4690,7 +4690,7 @@
         "id": "75044",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 2000",
-        "url": "https://spells.eqresource.com/spells.php?id=75044&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75044&source=live",
         "slots": [
           "Increase Damage Shield by 2000"
         ],
@@ -4737,7 +4737,7 @@
         "id": "75045",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 3000",
-        "url": "https://spells.eqresource.com/spells.php?id=75045&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75045&source=live",
         "slots": [
           "Increase Damage Shield by 3000"
         ],
@@ -4784,7 +4784,7 @@
         "id": "75046",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 4000",
-        "url": "https://spells.eqresource.com/spells.php?id=75046&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75046&source=live",
         "slots": [
           "Increase Damage Shield by 4000"
         ],
@@ -4831,7 +4831,7 @@
         "id": "75047",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 5000",
-        "url": "https://spells.eqresource.com/spells.php?id=75047&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75047&source=live",
         "slots": [
           "Increase Damage Shield by 5000"
         ],
@@ -4878,7 +4878,7 @@
         "id": "75048",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 6000",
-        "url": "https://spells.eqresource.com/spells.php?id=75048&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75048&source=live",
         "slots": [
           "Increase Damage Shield by 6000"
         ],
@@ -4925,7 +4925,7 @@
         "id": "75049",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 7000",
-        "url": "https://spells.eqresource.com/spells.php?id=75049&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75049&source=live",
         "slots": [
           "Increase Damage Shield by 7000"
         ],
@@ -4972,7 +4972,7 @@
         "id": "75050",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 8000",
-        "url": "https://spells.eqresource.com/spells.php?id=75050&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75050&source=live",
         "slots": [
           "Increase Damage Shield by 8000"
         ],
@@ -5019,7 +5019,7 @@
         "id": "75051",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 16000",
-        "url": "https://spells.eqresource.com/spells.php?id=75051&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75051&source=live",
         "slots": [
           "Increase Damage Shield by 16000"
         ],
@@ -5066,7 +5066,7 @@
         "id": "75052",
         "icon": "https://spells.eqresource.com/spellicons/157Self0.jpe",
         "effect": "Increase Damage Shield by 32000",
-        "url": "https://spells.eqresource.com/spells.php?id=75052&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75052&source=live",
         "slots": [
           "Increase Damage Shield by 32000"
         ],
@@ -5115,7 +5115,7 @@
         "id": "75004",
         "icon": "https://spells.eqresource.com/spellicons/47Lifetap0.jpe",
         "effect": "Decrease Current Hit Points by 790790",
-        "url": "https://spells.eqresource.com/spells.php?id=75004&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75004&source=live",
         "slots": [
           "Decrease Current Hit Points by 790790"
         ],
@@ -5172,7 +5172,7 @@
         "id": "75165",
         "icon": "https://spells.eqresource.com/spellicons/806Single0.jpe",
         "effect": "Decrease Current Hit Points by 660660 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75165&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75165&source=live",
         "slots": [
           "Decrease Current Hit Points by 660660 per Tick",
           "Inhibit Spell Casting (Spell Silence)",
@@ -5243,7 +5243,7 @@
         "id": "75137",
         "icon": "https://spells.eqresource.com/spellicons/1009Single0.jpe",
         "effect": "Decrease Current Hit Points by 790500",
-        "url": "https://spells.eqresource.com/spells.php?id=75137&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75137&source=live",
         "slots": [
           "Decrease Current Hit Points by 790500",
           "Root"
@@ -5313,7 +5313,7 @@
         "id": "75080",
         "icon": "https://spells.eqresource.com/spellicons/968Single0.jpe",
         "effect": "",
-        "url": "https://spells.eqresource.com/spells.php?id=75080&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75080&source=live",
         "slots": [],
         "details": [
           {
@@ -5368,7 +5368,7 @@
         "id": "75083",
         "icon": "https://spells.eqresource.com/spellicons/851Caster%20AE0.jpe",
         "effect": "Increase Max Hit Points by 45%",
-        "url": "https://spells.eqresource.com/spells.php?id=75083&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75083&source=live",
         "slots": [
           "Increase Max Hit Points by 45%"
         ],
@@ -5433,7 +5433,7 @@
         "id": "75195",
         "icon": "https://spells.eqresource.com/spellicons/851Single0.jpe",
         "effect": "Increase Spell Damage by 5% (v124, Before DoT Crit, After DD Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75195&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75195&source=live",
         "slots": [
           "Increase Spell Damage by 5% (v124, Before DoT Crit, After DD Crit)",
           "Increase Hit Damage by 5% (v185)",
@@ -5501,7 +5501,7 @@
         "id": "75092",
         "icon": "https://spells.eqresource.com/spellicons/778Single0.jpe",
         "effect": "Decrease Current Hit Points by 675500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75092&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75092&source=live",
         "slots": [
           "Decrease Current Hit Points by 675500 per Tick",
           "Increase Corruption Counter by 24",
@@ -5574,7 +5574,7 @@
         "id": "110",
         "icon": "https://spells.eqresource.com/spellicons/55Single0.jpe",
         "effect": "Place Holder",
-        "url": "https://spells.eqresource.com/spells.php?id=110&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=110&source=live",
         "slots": [
           "Place Holder"
         ],
@@ -5591,7 +5591,7 @@
         "id": "75013",
         "icon": "https://spells.eqresource.com/spellicons/43Caster%20PB0.jpe",
         "effect": "Feign Death (1% Chance)",
-        "url": "https://spells.eqresource.com/spells.php?id=75013&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75013&source=live",
         "slots": [
           "Feign Death (1% Chance)",
           "Decrease Current Hit Points by 775500"
@@ -5645,7 +5645,7 @@
         "id": "75115",
         "icon": "https://spells.eqresource.com/spellicons/1065Single0.jpe",
         "effect": "Decrease Current Hit Points by 875500",
-        "url": "https://spells.eqresource.com/spells.php?id=75115&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75115&source=live",
         "slots": [
           "Decrease Current Hit Points by 875500"
         ],
@@ -5702,7 +5702,7 @@
         "id": "75153",
         "icon": "https://spells.eqresource.com/spellicons/1746Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 850500",
-        "url": "https://spells.eqresource.com/spells.php?id=75153&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75153&source=live",
         "slots": [
           "Decrease Current Hit Points by 850500"
         ],
@@ -5763,7 +5763,7 @@
         "id": "75003",
         "icon": "https://spells.eqresource.com/spellicons/161Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 775775",
-        "url": "https://spells.eqresource.com/spells.php?id=75003&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75003&source=live",
         "slots": [
           "Decrease Current Hit Points by 775775"
         ],
@@ -5808,7 +5808,7 @@
         "id": "68235",
         "icon": "https://spells.eqresource.com/spellicons/78Self0.jpe",
         "effect": "Decrease Spell Damage Taken by 1% to 20% (v296, Before Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=68235&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68235&source=live",
         "slots": [
           "Decrease Spell Damage Taken by 1% to 20% (v296, Before Crit)",
           "Decrease Damage Shield Taken by 20%",
@@ -5863,7 +5863,7 @@
         "id": "75182",
         "icon": "https://spells.eqresource.com/spellicons/148Single0.jpe",
         "effect": "Absorb Spell Damage: 15%, Max per Hit: 600000",
-        "url": "https://spells.eqresource.com/spells.php?id=75182&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75182&source=live",
         "slots": [
           "Absorb Spell Damage: 15%, Max per Hit: 600000",
           "Absorb Melee Damage: 15%, Max per Hit: 600000",
@@ -5934,7 +5934,7 @@
         "id": "75104",
         "icon": "https://spells.eqresource.com/spellicons/1144Single0.jpe",
         "effect": "Decrease Current Hit Points by 850500",
-        "url": "https://spells.eqresource.com/spells.php?id=75104&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75104&source=live",
         "slots": [
           "Decrease Current Hit Points by 850500"
         ],
@@ -5989,7 +5989,7 @@
         "id": "75105",
         "icon": "https://spells.eqresource.com/spellicons/1144Single0.jpe",
         "effect": "Cap Hit Points at 25%",
-        "url": "https://spells.eqresource.com/spells.php?id=75105&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75105&source=live",
         "slots": [
           "Cap Hit Points at 25%"
         ],
@@ -6054,7 +6054,7 @@
         "id": "75103",
         "icon": "https://spells.eqresource.com/spellicons/1145Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 775500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75103&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75103&source=live",
         "slots": [
           "Decrease Current Hit Points by 775500 per Tick",
           "Inhibit Spell Casting (Spell Silence)"
@@ -6128,7 +6128,7 @@
         "id": "75131",
         "icon": "https://spells.eqresource.com/spellicons/1146Self0.jpe",
         "effect": "Increase Poison Counter by 60",
-        "url": "https://spells.eqresource.com/spells.php?id=75131&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75131&source=live",
         "slots": [
           "Increase Poison Counter by 60"
         ],
@@ -6185,7 +6185,7 @@
         "id": "75185",
         "icon": "https://spells.eqresource.com/spellicons/926Single0.jpe",
         "effect": "Increase Melee Haste by 45%",
-        "url": "https://spells.eqresource.com/spells.php?id=75185&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75185&source=live",
         "slots": [
           "Increase Melee Haste by 45%",
           "Decrease Cast Time by 0.75s"
@@ -6251,7 +6251,7 @@
         "id": "75134",
         "icon": "https://spells.eqresource.com/spellicons/593Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 815250",
-        "url": "https://spells.eqresource.com/spells.php?id=75134&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75134&source=live",
         "slots": [
           "Decrease Current Hit Points by 815250",
           "Inhibit Spell Casting (Spell Silence)"
@@ -6323,7 +6323,7 @@
         "id": "75135",
         "icon": "https://spells.eqresource.com/spellicons/593Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 815250",
-        "url": "https://spells.eqresource.com/spells.php?id=75135&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75135&source=live",
         "slots": [
           "Decrease Current Hit Points by 815250",
           "Inhibit Spell Casting (Spell Silence)"
@@ -6395,7 +6395,7 @@
         "id": "75151",
         "icon": "https://spells.eqresource.com/spellicons/593Directional%20AE0.jpe",
         "effect": "Fling",
-        "url": "https://spells.eqresource.com/spells.php?id=75151&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75151&source=live",
         "slots": [
           "Fling"
         ],
@@ -6450,7 +6450,7 @@
         "id": "75152",
         "icon": "https://spells.eqresource.com/spellicons/593Directional%20AE0.jpe",
         "effect": "Fling",
-        "url": "https://spells.eqresource.com/spells.php?id=75152&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75152&source=live",
         "slots": [
           "Fling"
         ],
@@ -6507,7 +6507,7 @@
         "id": "75178",
         "icon": "https://spells.eqresource.com/spellicons/1768Single0.jpe",
         "effect": "Decrease Current Hit Points by 725725",
-        "url": "https://spells.eqresource.com/spells.php?id=75178&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75178&source=live",
         "slots": [
           "Decrease Current Hit Points by 725725"
         ],
@@ -6564,7 +6564,7 @@
         "id": "75179",
         "icon": "https://spells.eqresource.com/spellicons/1771Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750750",
-        "url": "https://spells.eqresource.com/spells.php?id=75179&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75179&source=live",
         "slots": [
           "Decrease Current Hit Points by 750750"
         ],
@@ -6625,7 +6625,7 @@
         "id": "68243",
         "icon": "https://spells.eqresource.com/spellicons/8Single0.jpe",
         "effect": "Decrease Current Hit Points by 295000",
-        "url": "https://spells.eqresource.com/spells.php?id=68243&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68243&source=live",
         "slots": [
           "Decrease Current Hit Points by 295000",
           "Decrease Current Hit Points by 195000 per Tick"
@@ -6685,7 +6685,7 @@
         "id": "74960",
         "icon": "https://spells.eqresource.com/spellicons/8Single0.jpe",
         "effect": "Decrease Current Hit Points by 185313",
-        "url": "https://spells.eqresource.com/spells.php?id=74960&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74960&source=live",
         "slots": [
           "Decrease Current Hit Points by 185313",
           "Decrease Current Hit Points by 85313 per Tick"
@@ -6747,7 +6747,7 @@
         "id": "68251",
         "icon": "https://spells.eqresource.com/spellicons/156Self0.jpe",
         "effect": "Add Defensive Proc: Razor Slash with 1000% Rate Mod",
-        "url": "https://spells.eqresource.com/spells.php?id=68251&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68251&source=live",
         "slots": [
           "Add Defensive Proc: Razor Slash with 1000% Rate Mod"
         ],
@@ -6798,7 +6798,7 @@
         "id": "74965",
         "icon": "https://spells.eqresource.com/spellicons/-1Self0.jpe",
         "effect": "Add Defensive Proc: Razor Slash with 1000% Rate Mod",
-        "url": "https://spells.eqresource.com/spells.php?id=74965&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74965&source=live",
         "slots": [
           "Add Defensive Proc: Razor Slash with 1000% Rate Mod"
         ],
@@ -6851,7 +6851,7 @@
         "id": "75032",
         "icon": "https://spells.eqresource.com/spellicons/21Single0.jpe",
         "effect": "Decrease Current Hit Points by 590500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75032&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75032&source=live",
         "slots": [
           "Decrease Current Hit Points by 590500 per Tick"
         ],
@@ -6920,7 +6920,7 @@
         "id": "75042",
         "icon": "https://spells.eqresource.com/spellicons/161Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 125000",
-        "url": "https://spells.eqresource.com/spells.php?id=75042&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75042&source=live",
         "slots": [
           "Decrease Current Hit Points by 125000",
           "Push Back 3 Units and Up 12 Units"
@@ -6974,7 +6974,7 @@
         "id": "75058",
         "icon": "https://spells.eqresource.com/spellicons/161Frontal%20AE0.jpe",
         "effect": "Dispel Beneficial (100% Chance)",
-        "url": "https://spells.eqresource.com/spells.php?id=75058&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75058&source=live",
         "slots": [
           "Dispel Beneficial (100% Chance)",
           "Decrease Current Hit Points by 525500",
@@ -7034,7 +7034,7 @@
         "id": "75053",
         "icon": "https://spells.eqresource.com/spellicons/161Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 850850",
-        "url": "https://spells.eqresource.com/spells.php?id=75053&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75053&source=live",
         "slots": [
           "Decrease Current Hit Points by 850850"
         ],
@@ -7087,7 +7087,7 @@
         "id": "75063",
         "icon": "https://spells.eqresource.com/spellicons/963Single0.jpe",
         "effect": "Decrease Melee Haste by 50%",
-        "url": "https://spells.eqresource.com/spells.php?id=75063&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75063&source=live",
         "slots": [
           "Decrease Melee Haste by 50%",
           "Decrease Effective Casting Level by 50"
@@ -7157,7 +7157,7 @@
         "id": "75064",
         "icon": "https://spells.eqresource.com/spellicons/154Single0.jpe",
         "effect": "Fear up to Level 255",
-        "url": "https://spells.eqresource.com/spells.php?id=75064&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75064&source=live",
         "slots": [
           "Fear up to Level 255",
           "Increase Spell and DoT Damage Taken by 25% (v483, After Crit)",
@@ -7225,7 +7225,7 @@
         "id": "75065",
         "icon": "https://spells.eqresource.com/spellicons/901Single0.jpe",
         "effect": "Decrease Current Hit Points, Max: 80000 (4 Hit Points per 1 Target Mana)",
-        "url": "https://spells.eqresource.com/spells.php?id=75065&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75065&source=live",
         "slots": [
           "Decrease Current Hit Points, Max: 80000 (4 Hit Points per 1 Target Mana)"
         ],
@@ -7282,7 +7282,7 @@
         "id": "75066",
         "icon": "https://spells.eqresource.com/spellicons/545Single0.jpe",
         "effect": "Decrease Current Hit Points by 1850800",
-        "url": "https://spells.eqresource.com/spells.php?id=75066&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75066&source=live",
         "slots": [
           "Decrease Current Hit Points by 1850800"
         ],
@@ -7339,7 +7339,7 @@
         "id": "75187",
         "icon": "https://spells.eqresource.com/spellicons/722Single0.jpe",
         "effect": "Decrease Healing by 25% (v125, Before Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75187&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75187&source=live",
         "slots": [
           "Decrease Healing by 25% (v125, Before Crit)"
         ],
@@ -7408,7 +7408,7 @@
         "id": "75156",
         "icon": "https://spells.eqresource.com/spellicons/1092Single0.jpe",
         "effect": "Increase Melee Haste by 10%",
-        "url": "https://spells.eqresource.com/spells.php?id=75156&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75156&source=live",
         "slots": [
           "Increase Melee Haste by 10%",
           "Increase Hit Damage by 10% (v185)"
@@ -7470,7 +7470,7 @@
         "id": "75009",
         "icon": "https://spells.eqresource.com/spellicons/53Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 651184",
-        "url": "https://spells.eqresource.com/spells.php?id=75009&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75009&source=live",
         "slots": [
           "Decrease Current Hit Points by 651184"
         ],
@@ -7531,7 +7531,7 @@
         "id": "75010",
         "icon": "https://spells.eqresource.com/spellicons/53Self0.jpe",
         "effect": "Decrease Current Hit Points by 751184 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75010&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75010&source=live",
         "slots": [
           "Decrease Current Hit Points by 751184 per Tick"
         ],
@@ -7592,7 +7592,7 @@
         "id": "75154",
         "icon": "https://spells.eqresource.com/spellicons/1773Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 815500",
-        "url": "https://spells.eqresource.com/spells.php?id=75154&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75154&source=live",
         "slots": [
           "Decrease Current Hit Points by 815500"
         ],
@@ -7653,7 +7653,7 @@
         "id": "75161",
         "icon": "https://spells.eqresource.com/spellicons/779Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 275275",
-        "url": "https://spells.eqresource.com/spells.php?id=75161&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75161&source=live",
         "slots": [
           "Decrease Current Hit Points by 275275"
         ],
@@ -7712,7 +7712,7 @@
         "id": "75162",
         "icon": "https://spells.eqresource.com/spellicons/779Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 550550",
-        "url": "https://spells.eqresource.com/spells.php?id=75162&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75162&source=live",
         "slots": [
           "Decrease Current Hit Points by 550550"
         ],
@@ -7771,7 +7771,7 @@
         "id": "75163",
         "icon": "https://spells.eqresource.com/spellicons/779Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750750",
-        "url": "https://spells.eqresource.com/spells.php?id=75163&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75163&source=live",
         "slots": [
           "Decrease Current Hit Points by 750750"
         ],
@@ -7830,7 +7830,7 @@
         "id": "75164",
         "icon": "https://spells.eqresource.com/spellicons/779Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 650650",
-        "url": "https://spells.eqresource.com/spells.php?id=75164&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75164&source=live",
         "slots": [
           "Decrease Current Hit Points by 650650",
           "Decrease Current Hit Points by 325000 per Tick",
@@ -7906,7 +7906,7 @@
         "id": "75136",
         "icon": "https://spells.eqresource.com/spellicons/667Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 675500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75136&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75136&source=live",
         "slots": [
           "Decrease Current Hit Points by 675500 per Tick",
           "Decrease Movement Speed by 25%",
@@ -7982,7 +7982,7 @@
         "id": "75101",
         "icon": "https://spells.eqresource.com/spellicons/607Caster%20AE0.jpe",
         "effect": "Inhibit Spell Casting (Spell Silence)",
-        "url": "https://spells.eqresource.com/spells.php?id=75101&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75101&source=live",
         "slots": [
           "Inhibit Spell Casting (Spell Silence)"
         ],
@@ -8051,7 +8051,7 @@
         "id": "75138",
         "icon": "https://spells.eqresource.com/spellicons/17Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750000",
-        "url": "https://spells.eqresource.com/spells.php?id=75138&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75138&source=live",
         "slots": [
           "Decrease Current Hit Points by 750000",
           "Decrease Melee Haste by 10% (v371, Incremental)",
@@ -8122,7 +8122,7 @@
         "id": "75160",
         "icon": "https://spells.eqresource.com/spellicons/781Single0.jpe",
         "effect": "Decrease Spell and DoT Damage Taken by 1% to 50% (v483, After Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75160&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75160&source=live",
         "slots": [
           "Decrease Spell and DoT Damage Taken by 1% to 50% (v483, After Crit)",
           "Limit Spells: Discordant Melody I",
@@ -8189,7 +8189,7 @@
         "id": "75056",
         "icon": "https://spells.eqresource.com/spellicons/163Single0.jpe",
         "effect": "Decrease Current Hit Points by 775500",
-        "url": "https://spells.eqresource.com/spells.php?id=75056&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75056&source=live",
         "slots": [
           "Decrease Current Hit Points by 775500",
           "Decrease Current Mana by 2700"
@@ -8243,7 +8243,7 @@
         "id": "75057",
         "icon": "https://spells.eqresource.com/spellicons/172Single0.jpe",
         "effect": "Decrease Current Hit Points by 675500",
-        "url": "https://spells.eqresource.com/spells.php?id=75057&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75057&source=live",
         "slots": [
           "Decrease Current Hit Points by 675500",
           "Stun NPC for 10s (PC for 5.25s)"
@@ -8297,7 +8297,7 @@
         "id": "68241",
         "icon": "https://spells.eqresource.com/spellicons/216Directional%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 1755000",
-        "url": "https://spells.eqresource.com/spells.php?id=68241&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68241&source=live",
         "slots": [
           "Decrease Current Hit Points by 1755000"
         ],
@@ -8352,7 +8352,7 @@
         "id": "74958",
         "icon": "https://spells.eqresource.com/spellicons/-1Single0.jpe",
         "effect": "Decrease Current Hit Points by 341250",
-        "url": "https://spells.eqresource.com/spells.php?id=74958&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=74958&source=live",
         "slots": [
           "Decrease Current Hit Points by 341250"
         ],
@@ -8405,7 +8405,7 @@
         "id": "4348",
         "icon": "https://spells.eqresource.com/spellicons/161Self0.jpe",
         "effect": "Increase Melee Haste by 10%",
-        "url": "https://spells.eqresource.com/spells.php?id=4348&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=4348&source=live",
         "slots": [
           "Increase Melee Haste by 10%"
         ],
@@ -8466,7 +8466,7 @@
         "id": "75024",
         "icon": "https://spells.eqresource.com/spellicons/173Single0.jpe",
         "effect": "Decrease Attack by 500",
-        "url": "https://spells.eqresource.com/spells.php?id=75024&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75024&source=live",
         "slots": [
           "Decrease Attack by 500",
           "Decrease Current Hit Points by 650500 per Tick",
@@ -8536,7 +8536,7 @@
         "id": "75015",
         "icon": "https://spells.eqresource.com/spellicons/164Single0.jpe",
         "effect": "Increase Corruption Counter by 16",
-        "url": "https://spells.eqresource.com/spells.php?id=75015&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75015&source=live",
         "slots": [
           "Increase Corruption Counter by 16",
           "Cast on Duration Fade: Spite of Meldrath Effect"
@@ -8602,7 +8602,7 @@
         "id": "75016",
         "icon": "https://spells.eqresource.com/spellicons/164Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 650500",
-        "url": "https://spells.eqresource.com/spells.php?id=75016&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75016&source=live",
         "slots": [
           "Decrease Current Hit Points by 650500"
         ],
@@ -8667,7 +8667,7 @@
         "id": "75007",
         "icon": "https://spells.eqresource.com/spellicons/163Single0.jpe",
         "effect": "Decrease Current Hit Points by 63 per Tick (Growing @ 64/Tick)",
-        "url": "https://spells.eqresource.com/spells.php?id=75007&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75007&source=live",
         "slots": [
           "Decrease Current Hit Points by 63 per Tick (Growing @ 64/Tick)"
         ],
@@ -8732,7 +8732,7 @@
         "id": "75005",
         "icon": "https://spells.eqresource.com/spellicons/160Single0.jpe",
         "effect": "Decrease Current Hit Points by 250650",
-        "url": "https://spells.eqresource.com/spells.php?id=75005&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75005&source=live",
         "slots": [
           "Decrease Current Hit Points by 250650",
           "Decrease Current Hit Points by 650650 per Tick",
@@ -8804,7 +8804,7 @@
         "id": "75061",
         "icon": "https://spells.eqresource.com/spellicons/42Single0.jpe",
         "effect": "Decrease Current Hit Points by 675500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75061&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75061&source=live",
         "slots": [
           "Decrease Current Hit Points by 675500 per Tick",
           "Decrease Current Mana by 6000 per Tick",
@@ -8875,7 +8875,7 @@
         "id": "75190",
         "icon": "https://spells.eqresource.com/spellicons/820Single0.jpe",
         "effect": "Inhibit Spell Casting (Spell Silence)",
-        "url": "https://spells.eqresource.com/spells.php?id=75190&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75190&source=live",
         "slots": [
           "Inhibit Spell Casting (Spell Silence)"
         ],
@@ -8934,7 +8934,7 @@
         "id": "75201",
         "icon": "https://spells.eqresource.com/spellicons/820Single0.jpe",
         "effect": "Decrease Current Hit Points by 100 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75201&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75201&source=live",
         "slots": [
           "Decrease Current Hit Points by 100 per Tick"
         ],
@@ -8995,7 +8995,7 @@
         "id": "75141",
         "icon": "https://spells.eqresource.com/spellicons/1210Single0.jpe",
         "effect": "Increase Melee Haste by 25%",
-        "url": "https://spells.eqresource.com/spells.php?id=75141&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75141&source=live",
         "slots": [
           "Increase Melee Haste by 25%"
         ],
@@ -9056,7 +9056,7 @@
         "id": "75116",
         "icon": "https://spells.eqresource.com/spellicons/1330Single0.jpe",
         "effect": "Decrease Current Hit Points by 150500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75116&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75116&source=live",
         "slots": [
           "Decrease Current Hit Points by 150500 per Tick"
         ],
@@ -9123,7 +9123,7 @@
         "id": "75117",
         "icon": "https://spells.eqresource.com/spellicons/1330Single0.jpe",
         "effect": "Decrease Current Hit Points by 475500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75117&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75117&source=live",
         "slots": [
           "Decrease Current Hit Points by 475500 per Tick"
         ],
@@ -9190,7 +9190,7 @@
         "id": "75118",
         "icon": "https://spells.eqresource.com/spellicons/1330Single0.jpe",
         "effect": "Decrease Current Hit Points by 750500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75118&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75118&source=live",
         "slots": [
           "Decrease Current Hit Points by 750500 per Tick"
         ],
@@ -9259,7 +9259,7 @@
         "id": "68263",
         "icon": "https://spells.eqresource.com/spellicons/50Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 1072500",
-        "url": "https://spells.eqresource.com/spells.php?id=68263&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68263&source=live",
         "slots": [
           "Decrease Current Hit Points by 1072500"
         ],
@@ -9316,7 +9316,7 @@
         "id": "75110",
         "icon": "https://spells.eqresource.com/spellicons/892Single0.jpe",
         "effect": "Decrease Current Hit Points by 425500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75110&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75110&source=live",
         "slots": [
           "Decrease Current Hit Points by 425500 per Tick"
         ],
@@ -9385,7 +9385,7 @@
         "id": "75140",
         "icon": "https://spells.eqresource.com/spellicons/896Caster%20AE0.jpe",
         "effect": "Decrease Current Mana by 0.1% of Total Mana, Max: 0",
-        "url": "https://spells.eqresource.com/spells.php?id=75140&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75140&source=live",
         "slots": [
           "Decrease Current Mana by 0.1% of Total Mana, Max: 0",
           "Decrease Current Endurance by 0.1% of Total Endurance, Max: 0"
@@ -9443,7 +9443,7 @@
         "id": "68257",
         "icon": "https://spells.eqresource.com/spellicons/12Caster%20PB0.jpe",
         "effect": "Dispel (1000)",
-        "url": "https://spells.eqresource.com/spells.php?id=68257&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=68257&source=live",
         "slots": [
           "Dispel (1000)",
           "Dispel (1000)",
@@ -9512,7 +9512,7 @@
         "id": "75017",
         "icon": "https://spells.eqresource.com/spellicons/51Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 425500",
-        "url": "https://spells.eqresource.com/spells.php?id=75017&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75017&source=live",
         "slots": [
           "Decrease Current Hit Points by 425500"
         ],
@@ -9575,7 +9575,7 @@
         "id": "75018",
         "icon": "https://spells.eqresource.com/spellicons/51Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 650500",
-        "url": "https://spells.eqresource.com/spells.php?id=75018&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75018&source=live",
         "slots": [
           "Decrease Current Hit Points by 650500"
         ],
@@ -9638,7 +9638,7 @@
         "id": "75019",
         "icon": "https://spells.eqresource.com/spellicons/51Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 850500",
-        "url": "https://spells.eqresource.com/spells.php?id=75019&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75019&source=live",
         "slots": [
           "Decrease Current Hit Points by 850500"
         ],
@@ -9703,7 +9703,7 @@
         "id": "75172",
         "icon": "https://spells.eqresource.com/spellicons/701Single0.jpe",
         "effect": "Decrease Spell and DoT Damage Taken by 1% to 50% (v483, After Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75172&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75172&source=live",
         "slots": [
           "Decrease Spell and DoT Damage Taken by 1% to 50% (v483, After Crit)",
           "Limit Spells: Cutting Verse I",
@@ -9770,7 +9770,7 @@
         "id": "75084",
         "icon": "https://spells.eqresource.com/spellicons/485Caster%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 525500",
-        "url": "https://spells.eqresource.com/spells.php?id=75084&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75084&source=live",
         "slots": [
           "Decrease Current Hit Points by 525500"
         ],
@@ -9831,7 +9831,7 @@
         "id": "75197",
         "icon": "https://spells.eqresource.com/spellicons/1140Single0.jpe",
         "effect": "Decrease Spell Damage by 1% to 10% (v124, Before DoT Crit, After DD Crit)",
-        "url": "https://spells.eqresource.com/spells.php?id=75197&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75197&source=live",
         "slots": [
           "Decrease Spell Damage by 1% to 10% (v124, Before DoT Crit, After DD Crit)",
           "Decrease Hit Damage by 10% (v185)",
@@ -9898,7 +9898,7 @@
         "id": "75158",
         "icon": "https://spells.eqresource.com/spellicons/1170Single0.jpe",
         "effect": "Decrease Current Hit Points by 375500",
-        "url": "https://spells.eqresource.com/spells.php?id=75158&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75158&source=live",
         "slots": [
           "Decrease Current Hit Points by 375500",
           "Decrease Current Hit Points by 550500 per Tick",
@@ -9970,7 +9970,7 @@
         "id": "75033",
         "icon": "https://spells.eqresource.com/spellicons/198Self0.jpe",
         "effect": "Cast on Skill Use: Vis Percussio Proc with 50% Rate Mod",
-        "url": "https://spells.eqresource.com/spells.php?id=75033&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75033&source=live",
         "slots": [
           "Cast on Skill Use: Vis Percussio Proc with 50% Rate Mod"
         ],
@@ -10031,7 +10031,7 @@
         "id": "75034",
         "icon": "https://spells.eqresource.com/spellicons/199Self0.jpe",
         "effect": "Cast on Skill Use: Vita Anuimis Proc with 50% Rate Mod",
-        "url": "https://spells.eqresource.com/spells.php?id=75034&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75034&source=live",
         "slots": [
           "Cast on Skill Use: Vita Anuimis Proc with 50% Rate Mod"
         ],
@@ -10092,7 +10092,7 @@
         "id": "75031",
         "icon": "https://spells.eqresource.com/spellicons/174Caster%20PB0.jpe",
         "effect": "Decrease Current Hit Points by 575500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75031&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75031&source=live",
         "slots": [
           "Decrease Current Hit Points by 575500 per Tick",
           "Decrease Melee Haste by 55%"
@@ -10156,7 +10156,7 @@
         "id": "75039",
         "icon": "https://spells.eqresource.com/spellicons/174Caster%20PB0.jpe",
         "effect": "Decrease Melee Haste by 55% (v371, Incremental)",
-        "url": "https://spells.eqresource.com/spells.php?id=75039&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75039&source=live",
         "slots": [
           "Decrease Melee Haste by 55% (v371, Incremental)",
           "Decrease Current Hit Points by 550500 per Tick"
@@ -10222,7 +10222,7 @@
         "id": "75023",
         "icon": "https://spells.eqresource.com/spellicons/8Caster%20PB0.jpe",
         "effect": "Increase Spell Mana Cost by 1% to 50%",
-        "url": "https://spells.eqresource.com/spells.php?id=75023&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75023&source=live",
         "slots": [
           "Increase Spell Mana Cost by 1% to 50%",
           "Decrease Current Hit Points by 450500",
@@ -10304,7 +10304,7 @@
         "id": "75113",
         "icon": "https://spells.eqresource.com/spellicons/1140Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 675500 per Tick",
-        "url": "https://spells.eqresource.com/spells.php?id=75113&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75113&source=live",
         "slots": [
           "Decrease Current Hit Points by 675500 per Tick",
           "Increase Corruption Counter by 30"
@@ -10378,7 +10378,7 @@
         "id": "75075",
         "icon": "https://spells.eqresource.com/spellicons/663Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 750500",
-        "url": "https://spells.eqresource.com/spells.php?id=75075&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75075&source=live",
         "slots": [
           "Decrease Current Hit Points by 750500",
           "Fling"
@@ -10448,7 +10448,7 @@
         "id": "75059",
         "icon": "https://spells.eqresource.com/spellicons/162Caster%20PB0.jpe",
         "effect": "Dispel Beneficial (100% Chance)",
-        "url": "https://spells.eqresource.com/spells.php?id=75059&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75059&source=live",
         "slots": [
           "Dispel Beneficial (100% Chance)",
           "Decrease Current Hit Points by 625500",
@@ -10501,7 +10501,7 @@
         "id": "75124",
         "icon": "https://spells.eqresource.com/spellicons/494Target%20AE0.jpe",
         "effect": "Decrease Current Hit Points by 770750",
-        "url": "https://spells.eqresource.com/spells.php?id=75124&source=beta",
+        "url": "https://spells.eqresource.com/spells.php?id=75124&source=live",
         "slots": [
           "Decrease Current Hit Points by 770750"
         ],

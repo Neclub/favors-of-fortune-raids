@@ -1,4 +1,4 @@
-"""Check staff forum posts and beta spell files, then update the site."""
+"""Check staff forum posts and live spell files, then update the site."""
 
 import configparser
 import difflib
@@ -51,7 +51,7 @@ BLOCK = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "tr", "table", "b
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 SEARCH = (
     "https://spells.eqresource.com/spellsearch.php?name={}"
-    "&class=&level=1&range=greater&expac=&source=beta&searchname=true&strict=true"
+    "&class=&level=1&range=greater&expac=&source=live&searchname=true&strict=true"
 )
 
 class Element:
@@ -392,7 +392,20 @@ def post_id(url):
 
 
 def spell_page(spell_id):
-    return f"https://spells.eqresource.com/spells.php?id={spell_id}&source=beta"
+    return f"https://spells.eqresource.com/spells.php?id={spell_id}&source=live"
+
+
+def point_spell_links_live(data):
+    """Record a change when a saved spell link is not the live EQResource page."""
+    changes = []
+    for name, entry in spell_entries(data):
+        url = spell_page(entry["id"])
+        current = entry.get("url") or ""
+        if current == url:
+            continue
+        entry["url"] = url
+        changes.append((name, entry["id"], "Link", current, url))
+    return changes
 
 
 def normalize(lines):
@@ -646,7 +659,7 @@ SPELL_RENAME_RE = re.compile(
 
 
 def apply_staff_spell_renames(data, notes, bundle, log, label):
-    """Rename a site spell when a staff reply and the beta files agree on the new name."""
+    """Rename a site spell when a staff reply and the live files agree on the new name."""
     if not notes or bundle is None:
         return []
     changed = []
@@ -663,7 +676,7 @@ def apply_staff_spell_renames(data, notes, bundle, log, label):
         if not bucket or spell_id not in bucket.get("ids", []):
             log.append(
                 f"  {label}: staff rename {old_name} -> {new_name} ({spell_id}) skipped; "
-                "beta files do not have that id under the new name."
+                "live files do not have that id under the new name."
             )
             continue
         if old_name in data["spells"] and new_name not in data["spells"]:
@@ -928,10 +941,8 @@ def search_spell_ids(session, name):
         label = re.sub(r"\s+", " ", label).strip()
         if label.casefold() == wanted:
             found.append((spell_match.group(1), href))
-    beta = [spell_id for spell_id, href in found if "source=beta" in href]
-    pool = beta or [spell_id for spell_id, _href in found]
     ids = []
-    for spell_id in pool:
+    for spell_id, _href in found:
         if spell_id not in ids:
             ids.append(spell_id)
     return ids
@@ -956,20 +967,20 @@ def add_spell(data, name, spell_id, html):
     return True
 
 
-def load_beta_bundle(log):
-    """Download the beta client spell files and return the tables the compare uses."""
-    folder = compare_spells.DOWNLOADS / "beta"
+def load_live_bundle(log):
+    """Download the live client spell files and return the tables the compare uses."""
+    folder = compare_spells.DOWNLOADS / "live"
     try:
-        compare_spells.download_server("beta", folder)
+        compare_spells.download_server("live", folder)
     except Exception as exc:
         if (folder / "spells_us.txt").is_file():
-            log.append(f"  Could not refresh the beta spell files ({exc}). Using the last download.")
+            log.append(f"  Could not refresh the live spell files ({exc}). Using the last download.")
         else:
-            log.append(f"  Could not download the beta spell files ({exc}).")
+            log.append(f"  Could not download the live spell files ({exc}).")
             return None
     spells = compare_spells.load_spells(folder / "spells_us.txt")
     if not spells:
-        log.append("  The beta spell file had no spells.")
+        log.append("  The live spell file had no spells.")
         return None
     strings = compare_spells.load_strings(folder / "spells_us_str.txt")
     text = compare_spells.load_dbstr(folder / "dbstr_us.txt")
@@ -994,15 +1005,12 @@ def index_spell_names(spells):
         key = spell["name"].strip().casefold()
         if not key:
             continue
-        bucket = found.setdefault(key, {"name": spell["name"].strip(), "ids": [], "beta_ids": []})
+        bucket = found.setdefault(key, {"name": spell["name"].strip(), "ids": []})
         spell_id = str(spell["id"])
         if spell_id not in bucket["ids"]:
             bucket["ids"].append(spell_id)
-        if spell["beta_only"] and spell_id not in bucket["beta_ids"]:
-            bucket["beta_ids"].append(spell_id)
     for bucket in found.values():
         bucket["ids"].sort(key=int)
-        bucket["beta_ids"].sort(key=int)
     return found
 
 
@@ -1089,14 +1097,15 @@ def record_file_diffs(name, entry, diffs, changes):
 
 
 def refresh_spell_page(session, name, entry):
-    html = session.get(entry.get("url") or spell_page(entry["id"]))
+    html = session.get(spell_page(entry["id"]))
     if spell_blocked(html):
         raise SignInRequired("EQResource")
+    entry["url"] = spell_page(entry["id"])
     return update_spell(name, entry, html)
 
 
 def audit_spell_pages(session, pending, log, changes):
-    """Read every spell page. Used when the beta spell files are unavailable."""
+    """Read every spell page. Used when the live spell files are unavailable."""
     signed_out = False
     console(f"Checking {len(pending)} spells...")
     for index, (name, entry) in enumerate(pending, start=1):
@@ -1106,7 +1115,7 @@ def audit_spell_pages(session, pending, log, changes):
         try:
             found = refresh_spell_page(session, name, entry)
         except SignInRequired:
-            message = "  EQResource beta spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. Remaining spells were left unchanged."
+            message = "  EQResource spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. Remaining spells were left unchanged."
             log.append(message)
             console(message.strip())
             signed_out = True
@@ -1129,7 +1138,7 @@ def audit_spells_from_files(session, pending, bundle, log, changes):
         diffs = spell_file_diffs(name, entry, bundle)
         if diffs is None:
             missing += 1
-            log.append(f"  {name} {entry['id']}: not in the beta spell files, so it was left unchanged.")
+            log.append(f"  {name} {entry['id']}: not in the live spell files, so it was left unchanged.")
             continue
         if needs_spell_page(diffs):
             page_ids.append((name, entry, diffs))
@@ -1137,7 +1146,7 @@ def audit_spells_from_files(session, pending, bundle, log, changes):
         record_file_diffs(name, entry, diffs, changes)
     console(
         f"Spell files compared. Reading {len(page_ids)} changed spell pages"
-        + (f", {missing} missing from the beta files." if missing else ".")
+        + (f", {missing} missing from the live files." if missing else ".")
     )
     signed_out = False
     for index, (name, entry, diffs) in enumerate(page_ids, start=1):
@@ -1148,7 +1157,7 @@ def audit_spells_from_files(session, pending, bundle, log, changes):
         try:
             found = refresh_spell_page(session, name, entry)
         except SignInRequired:
-            message = "  EQResource beta spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. Remaining spell pages were not read. Values from the spell files were still applied."
+            message = "  EQResource spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. Remaining spell pages were not read. Values from the spell files were still applied."
             log.append(message)
             console(message.strip())
             signed_out = True
@@ -1169,18 +1178,18 @@ def audit_spells_from_files(session, pending, bundle, log, changes):
 
 
 def lookup_spell_name(name, name_index, skip_ids, seen, existing_ids):
-    """Classify a writeup name against the beta spell-file index."""
+    """Classify a writeup name against the live spell-file index."""
     bucket = name_index.get(name.strip().casefold())
     if not bucket:
         return "missing", []
-    beta_ids = bucket.get("beta_ids") or []
-    if not beta_ids:
-        return "live", bucket["ids"]
-    if len(beta_ids) > 4:
-        return "ambiguous", beta_ids
+    live_ids = bucket.get("ids") or []
+    if not live_ids:
+        return "missing", []
+    if len(live_ids) > 4:
+        return "ambiguous", live_ids
     needed = [
         spell_id
-        for spell_id in beta_ids
+        for spell_id in live_ids
         if spell_id not in skip_ids and spell_id not in seen and spell_id not in existing_ids
     ]
     if not needed:
@@ -1191,18 +1200,18 @@ def lookup_spell_name(name, name_index, skip_ids, seen, existing_ids):
 def log_unmatched_name(log, name, name_index):
     near, total = near_spell_names(name, name_index)
     if not near:
-        log.append(f"  {name}: no exact beta spell with this name")
+        log.append(f"  {name}: no exact live spell with this name")
         return
     shown = [f"{bucket['name']} ({', '.join(bucket['ids'])})" for bucket in near]
     extra = f" and {total - len(shown)} more" if total > len(shown) else ""
-    log.append(f"  {name}: no exact beta spell. Closest: {'; '.join(shown)}{extra}")
+    log.append(f"  {name}: no exact live spell. Closest: {'; '.join(shown)}{extra}")
 
 
 def audit_spells(session, data, extra_names, log, staff_notes=None):
     log.append("")
     log.append("Spells")
     skip_ids, skip_names = load_exclusions()
-    changes = []
+    changes = point_spell_links_live(data)
     seen = {match["id"] for _name, match in spell_entries(data)}
     pending = [
         (name, entry)
@@ -1211,8 +1220,8 @@ def audit_spells(session, data, extra_names, log, staff_notes=None):
         and name not in skip_names
         and (entry.get("effect") or "") != "Place Holder"
     ]
-    console("Downloading beta spell files...")
-    bundle = load_beta_bundle(log)
+    console("Downloading live spell files...")
+    bundle = load_live_bundle(log)
     if bundle is None:
         log.append("  Spell pages will be checked directly.")
         signed_out = audit_spell_pages(session, pending, log, changes)
@@ -1245,7 +1254,7 @@ def audit_spells(session, data, extra_names, log, staff_notes=None):
                         console(f"Searching EQResource for {name}...")
                         needed = search_spell_ids(session, name)
                     except SignInRequired:
-                        log.append("  EQResource beta spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. New spell names were not added.")
+                        log.append("  EQResource spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. New spell names were not added.")
                         break
                     except Exception as exc:
                         log.append(f"  {name}: search failed ({exc})")
@@ -1254,11 +1263,7 @@ def audit_spells(session, data, extra_names, log, staff_notes=None):
                 else:
                     status, found_ids = lookup_spell_name(name, bundle["index"], skip_ids, seen, existing_ids)
                     if status == "ambiguous":
-                        log.append(f"  {name}: {len(found_ids)} beta spells share this exact name, so none were added.")
-                        continue
-                    if status == "live":
-                        log.append(f"  {name}: {name} ({', '.join(found_ids)}) is in the spell files and is not beta-only, so it was not added.")
-                        log_unmatched_name(log, name, bundle["index"])
+                        log.append(f"  {name}: {len(found_ids)} live spells share this exact name, so none were added.")
                         continue
                     if status == "present":
                         log.append(f"  {name}: already on the site")
@@ -1269,7 +1274,7 @@ def audit_spells(session, data, extra_names, log, staff_notes=None):
                     needed = found_ids
             if not needed:
                 if name not in data["spells"]:
-                    log.append(f"  {name}: no beta spell page was found")
+                    log.append(f"  {name}: no live spell page was found")
                 continue
             source = "note file" if known_ids else "updated writeup"
             for spell_id in needed:
@@ -1279,7 +1284,7 @@ def audit_spells(session, data, extra_names, log, staff_notes=None):
                     log.append(f"  {name} {spell_id}: could not be read ({exc})")
                     continue
                 if spell_blocked(html):
-                    log.append("  EQResource beta spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. New spell names were not added.")
+                    log.append("  EQResource spell data needs a Firefox login. Sign in with Firefox, choose to stay logged in, and run AuditAndAmend again. New spell names were not added.")
                     signed_out = True
                     break
                 if add_spell(data, name, spell_id, html):
@@ -1411,7 +1416,7 @@ def publish():
     committed = git(
         "commit",
         "-m",
-        "Update the site from the latest beta forum posts and spell pages.",
+        "Update the site from the latest forum posts and live spell pages.",
         identity=True,
     )
     if committed.returncode != 0:

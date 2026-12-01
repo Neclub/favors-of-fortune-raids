@@ -1,6 +1,6 @@
 # Favors of Fortune Raids
 
-Staff raid writeups for the Favors of Fortune beta, with beta spell icons and spell IDs from EQResource.
+Staff raid writeups for Favors of Fortune, with live spell icons and spell IDs from EQResource.
 
 The site is at https://neclub.github.io/favors-of-fortune-raids/
 

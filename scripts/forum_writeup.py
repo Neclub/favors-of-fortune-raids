@@ -146,7 +146,7 @@ def spell_url(name):
 
 
 def spell_page(spell_id):
-    return f"https://spells.eqresource.com/spells.php?id={spell_id}&source=beta"
+    return f"https://spells.eqresource.com/spells.php?id={spell_id}&source=live"
 
 
 def load_lookup():

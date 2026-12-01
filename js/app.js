@@ -22,7 +22,7 @@ function el(tag, className, text) {
 }
 
 function spellPage(id) {
-  return `https://spells.eqresource.com/spells.php?id=${id}&source=beta`;
+  return `https://spells.eqresource.com/spells.php?id=${id}&source=live`;
 }
 
 function openInNewTab(link) {
@@ -61,7 +61,7 @@ function fillCard(matches, name) {
     const idLink = openInNewTab(document.createElement("a"));
     idLink.className = "spell-card-id";
     idLink.href = match.url || spellPage(match.id);
-    idLink.textContent = `Beta ${match.id}`;
+    idLink.textContent = `Live ${match.id}`;
     title.append(nameLink, idLink);
     head.append(img, title);
     block.append(head);
@@ -118,7 +118,7 @@ function appendSpell(parent, name, showEffect) {
   link.href = matches.length === 1 ? matches[0].url : matches[0].url;
   link.textContent = name;
   if (matches.length > 1) {
-    link.href = `https://spells.eqresource.com/spellsearch.php?name=${encodeURIComponent(name)}&class=&level=1&range=greater&expac=&source=beta&searchname=true&strict=true`;
+    link.href = `https://spells.eqresource.com/spellsearch.php?name=${encodeURIComponent(name)}&class=&level=1&range=greater&expac=&source=live&searchname=true&strict=true`;
   }
   wrap.dataset.spell = name;
   wrap.append(link);

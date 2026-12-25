@@ -3,6 +3,8 @@ const writeup = document.getElementById("writeup");
 
 let data = null;
 let selectedId = "";
+let spellStatus = { lastChecked: "", lastChanged: "" };
+let changelog = { note: "", changes: [] };
 
 let cachedSpellNames = null;
 let spellIndex = [];
@@ -265,18 +267,105 @@ function renderRaid(raid) {
   }
 }
 
-function selectRaid(id, updateHash, keepCard) {
-  const raid = data.tiers.flatMap((tier) => tier.raids).find((item) => item.id === id);
-  if (!raid) return;
-  const raidChanged = id !== selectedId;
-  selectedId = id;
-  if (updateHash && raidChanged) history.pushState({ raid: id }, "", `#${id}`);
+function formatCentralDate(value) {
+  if (!value) return "Not recorded";
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    const [year, month, day] = value.split("-").map(Number);
+    return new Intl.DateTimeFormat("en-US", {
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    }).format(new Date(year, month - 1, day));
+  }
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return value;
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Chicago",
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  }).format(date);
+}
+
+function renderChips() {
+  const chips = document.getElementById("update-chips");
+  chips.replaceChildren();
+  [
+    ["Last checked", spellStatus.lastChecked],
+    ["Last changed", spellStatus.lastChanged],
+  ].forEach(([label, value]) => {
+    const chip = el("div", "update-chip");
+    chip.append(el("span", "update-chip-label", label), el("span", "update-chip-value", formatCentralDate(value)));
+    chips.append(chip);
+  });
+}
+
+function setActiveNav(id) {
   navList.querySelectorAll(".nav-btn").forEach((button) => {
     const active = button.dataset.raid === id;
     button.classList.toggle("active", active);
     if (active) button.setAttribute("aria-current", "true");
     else button.removeAttribute("aria-current");
   });
+}
+
+function renderChangelog() {
+  writeup.classList.add("changelog-view");
+  writeup.replaceChildren();
+  writeup.append(el("h1", "", "Spell Data Changelog"));
+  if (changelog.note) writeup.append(el("p", "changelog-note", changelog.note));
+  const changes = [...(changelog.changes || [])].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+  if (!changes.length) {
+    writeup.append(el("p", "changelog-empty", "No spell-data changes have been recorded."));
+    return;
+  }
+  const groups = [];
+  changes.forEach((entry) => {
+    const last = groups[groups.length - 1];
+    if (!last || last.date !== entry.date) groups.push({ date: entry.date, rows: [entry] });
+    else last.rows.push(entry);
+  });
+  groups.forEach((group) => {
+    const section = el("section", "changelog-group");
+    section.append(el("h2", "", formatCentralDate(group.date)));
+    const table = el("table", "changelog-table");
+    const head = document.createElement("thead");
+    const headRow = document.createElement("tr");
+    ["Spell", "Spell ID", "Field", "Previous", "New"].forEach((label) => headRow.append(el("th", "", label)));
+    head.append(headRow);
+    const body = document.createElement("tbody");
+    group.rows.forEach((entry) => {
+      const row = document.createElement("tr");
+      [entry.spell, entry.id, entry.field, entry.previous, entry.new].forEach((value) => {
+        row.append(el("td", "", value || ""));
+      });
+      body.append(row);
+    });
+    table.append(head, body);
+    section.append(table);
+    writeup.append(section);
+  });
+}
+
+function selectChangelog(updateHash) {
+  const changed = selectedId !== "changelog";
+  selectedId = "changelog";
+  if (updateHash && changed) history.pushState({ raid: "changelog" }, "", "#changelog");
+  setActiveNav("changelog");
+  renderChangelog();
+  showEmptyCard();
+  document.getElementById("content").scrollTop = 0;
+  window.scrollTo(0, 0);
+}
+
+function selectRaid(id, updateHash, keepCard) {
+  const raid = data.tiers.flatMap((tier) => tier.raids).find((item) => item.id === id);
+  if (!raid) return;
+  const raidChanged = id !== selectedId;
+  selectedId = id;
+  writeup.classList.remove("changelog-view");
+  if (updateHash && raidChanged) history.pushState({ raid: id }, "", `#${id}`);
+  setActiveNav(id);
   const active = navList.querySelector(`.nav-btn[data-raid="${id}"]`);
   const group = active?.closest(".nav-group");
   if (group) {
@@ -299,6 +388,13 @@ function selectRaid(id, updateHash, keepCard) {
 
 function renderNav() {
   navList.replaceChildren();
+  const changelogButton = document.createElement("button");
+  changelogButton.type = "button";
+  changelogButton.className = "nav-btn";
+  changelogButton.dataset.raid = "changelog";
+  changelogButton.textContent = "Spell Data Changelog";
+  changelogButton.addEventListener("click", () => selectChangelog(true));
+  navList.append(changelogButton);
   data.tiers.forEach((tier, tierIndex) => {
     const group = el("div", "nav-group");
     if (tierIndex !== 0) group.classList.add("collapsed");
@@ -587,27 +683,50 @@ function bindSearch() {
 
 function raidIdFromLocation() {
   const fromHash = decodeURIComponent(location.hash.replace(/^#/, ""));
+  if (fromHash === "changelog") return "changelog";
   const known = data.tiers.flatMap((tier) => tier.raids).some((raid) => raid.id === fromHash);
   return known ? fromHash : data.tiers[0].raids[0].id;
+}
+
+function openLocation(id, updateHash) {
+  if (id === "changelog") selectChangelog(updateHash);
+  else selectRaid(id, updateHash);
 }
 
 function onHistoryNavigation() {
   const id = raidIdFromLocation();
   if (id === selectedId) return;
-  selectRaid(id, false);
+  openLocation(id, false);
+}
+
+async function readJson(path, fallback) {
+  try {
+    const response = await fetch(path);
+    if (!response.ok) return fallback;
+    return await response.json();
+  } catch {
+    return fallback;
+  }
 }
 
 async function start() {
   const response = await fetch("data/raids.json");
   data = await response.json();
+  spellStatus = await readJson("data/spell_status.json", spellStatus);
+  const savedChangelog = await readJson("data/changelog.json", changelog);
+  changelog = {
+    note: savedChangelog.note || "",
+    changes: Array.isArray(savedChangelog) ? savedChangelog : (savedChangelog.changes || []),
+  };
   cachedSpellNames = null;
+  renderChips();
   renderNav();
   buildSpellIndex();
   bindSearch();
   window.addEventListener("popstate", onHistoryNavigation);
   window.addEventListener("hashchange", onHistoryNavigation);
   if (searchInput.value.trim()) renderSearch(searchInput.value);
-  selectRaid(raidIdFromLocation(), false);
+  openLocation(raidIdFromLocation(), false);
 }
 
 start().catch(() => {

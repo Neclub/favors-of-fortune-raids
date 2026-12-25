@@ -219,6 +219,81 @@ body {
   font-weight: 600;
 }
 
+.update-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.update-chip {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--panel);
+  line-height: 1.25;
+}
+
+.update-chip-label {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.update-chip-value {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.changelog-note,
+.changelog-empty {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.changelog-group {
+  margin: 0 0 28px;
+}
+
+.changelog-group h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.changelog-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.changelog-table th,
+.changelog-table td {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.changelog-table th {
+  background: var(--panel);
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.changelog-table td {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
 #navList {
   display: flex;
   flex-direction: column;
@@ -314,6 +389,10 @@ a:focus-visible {
 
 .writeup {
   max-width: 48rem;
+}
+
+.writeup.changelog-view {
+  max-width: 64rem;
 }
 
 .writeup h1 {

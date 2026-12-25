@@ -2,6 +2,7 @@
 
 import json
 import re
+import sys
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -9,6 +10,10 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+from spell_changelog import EMPTY_NOTE, load_changelog
+
 RAIDS = ROOT / "data" / "raids.json"
 OUT = ROOT / "Info" / "FoF_Raid_Spells.xlsx"
 FOLDERS = [
@@ -311,7 +316,68 @@ def build():
             sheet.print_title_rows = "1:1"
             sheet.sheet_view.showGridLines = False
             sheet.sheet_view.zoomScale = 110
+    add_changelog_sheet(book, header_font, header_fill, wrap)
     return book
+
+
+def add_changelog_sheet(book, header_font, header_fill, wrap):
+    changelog = load_changelog()
+    sheet = book.create_sheet("Spell Data Changelog")
+    headers = ["Date", "Spell", "Spell ID", "Field", "Previous", "New"]
+    note = (changelog.get("note") or "").strip()
+    changes = list(changelog.get("changes") or [])
+    changes.sort(key=lambda row: row.get("date") or "", reverse=True)
+    row_index = 1
+    if note:
+        sheet.cell(row_index, 1, note)
+        sheet.merge_cells(start_row=row_index, start_column=1, end_row=row_index, end_column=6)
+        sheet.cell(row_index, 1).font = Font(bold=True, color="1B212B")
+        sheet.cell(row_index, 1).alignment = wrap
+        row_index += 1
+    for column, header in enumerate(headers, start=1):
+        cell = sheet.cell(row_index, column, header)
+        cell.font = header_font
+        cell.fill = header_fill
+        cell.alignment = Alignment(vertical="center")
+    header_row = row_index
+    if not changes:
+        sheet.cell(header_row + 1, 1, EMPTY_NOTE)
+        sheet.merge_cells(start_row=header_row + 1, start_column=1, end_row=header_row + 1, end_column=6)
+        sheet.cell(header_row + 1, 1).alignment = wrap
+    else:
+        for entry in changes:
+            sheet.append([
+                entry.get("date") or "",
+                entry.get("spell") or "",
+                entry.get("id") or "",
+                entry.get("field") or "",
+                entry.get("previous") or "",
+                entry.get("new") or "",
+            ])
+    widths = [14, 28, 14, 18, 55, 55]
+    for column, width in enumerate(widths, start=1):
+        sheet.column_dimensions[get_column_letter(column)].width = width
+    for row in sheet.iter_rows(min_row=header_row + 1):
+        needed = 1
+        for cell, width in zip(row, widths):
+            cell.alignment = wrap
+            text = "" if cell.value is None else str(cell.value)
+            lines = 0
+            for line in text.splitlines() or [""]:
+                lines += max(1, -(-len(line) // max(width - 1, 1)))
+            needed = max(needed, lines)
+        sheet.row_dimensions[row[0].row].height = needed * 16
+    sheet.freeze_panes = f"A{header_row + 1}"
+    sheet.auto_filter.ref = f"A{header_row}:F{max(sheet.max_row, header_row)}"
+    sheet.page_setup.orientation = "landscape"
+    sheet.page_setup.fitToPage = True
+    sheet.page_setup.fitToWidth = 1
+    sheet.page_setup.fitToHeight = 0
+    sheet.sheet_properties.pageSetUpPr.fitToPage = True
+    sheet.page_setup.paperSize = sheet.PAPERSIZE_TABLOID
+    sheet.sheet_view.showGridLines = False
+    sheet.sheet_view.zoomScale = 110
+    sheet.oddHeader.left.text = "Spell Data Changelog"
 
 
 def main():
@@ -320,7 +386,10 @@ def main():
     book.save(OUT)
     print(f"wrote {OUT}")
     for sheet in book.worksheets:
-        print(f"  {sheet.title}: {sheet.max_row - 1} spells")
+        if sheet.title == "Spell Data Changelog":
+            print(f"  {sheet.title}: {max(sheet.max_row - 1, 0)} rows")
+        else:
+            print(f"  {sheet.title}: {sheet.max_row - 1} spells")
 
 
 if __name__ == "__main__":

@@ -2,8 +2,8 @@
 
 on:
   schedule:
-    # Every day at 15:00 UTC. Only runs the update when the live spell files changed.
-    - cron: "0 15 * * *"
+    # Every day at 18:00 UTC. That is noon CST, and 1:00 PM during daylight saving time.
+    - cron: "0 18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,41 +22,61 @@ jobs:
       - name: Install Python packages
         run: pip install openpyxl python-docx
 
-      - name: Limit the schedule to 2027
+      - name: Check whether automatic updates have ended
         id: gate
         run: |
-          year="$(date -u +%Y)"
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$year" = "2027" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] && python scripts/spell_changelog.py --schedule-ended; then
+            echo "ended=true" >> "$GITHUB_OUTPUT"
+            echo "Automatic spell updates ended after December 31, 2027."
           else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Skipping. The spell update only runs during 2027."
+            echo "ended=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Record that automatic spell updates have ended
+        if: steps.gate.outputs.ended == 'true'
+        run: |
+          python scripts/spell_changelog.py --end-updates
+          python scripts/build_spreadsheet.py
+          git config user.name "Neclub"
+          git config user.email "18217817+Neclub@users.noreply.github.com"
+          git add data/changelog.json data/spell_status.json Info/FoF_Raid_Spells.xlsx
+          if git diff --cached --quiet; then
+            echo "The no-longer-updated note is already saved."
+          else
+            git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Note that automatic spell updates have ended."
+            git push origin HEAD
           fi
 
       - name: Check the live spell files for a patch
         id: check
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.ended != 'true'
         env:
           CANDIDATE: ${{ runner.temp }}/patch_state.json
         run: python scripts/check_patch.py --candidate "$CANDIDATE"
 
+      - name: Save the last-checked date
+        if: steps.check.outcome == 'success'
+        run: python scripts/spell_changelog.py --mark-checked
+
       - name: Update live spell data
         id: update
-        if: steps.gate.outputs.run == 'true' && (steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
+        if: steps.check.outcome == 'success' && (steps.check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
         run: python scripts/AuditAndAmend.py --spells-only --publish
 
       - name: Save the checked spell file version
-        if: steps.update.outcome == 'success'
+        if: steps.check.outcome == 'success' && (steps.update.outcome == 'success' || steps.update.outcome == 'skipped')
         env:
           CANDIDATE: ${{ runner.temp }}/patch_state.json
         run: |
-          cp "$CANDIDATE" data/patch_state.json
+          if [ "${{ steps.update.outcome }}" = "success" ]; then
+            cp "$CANDIDATE" data/patch_state.json
+          fi
           git config user.name "Neclub"
           git config user.email "18217817+Neclub@users.noreply.github.com"
-          git add data/patch_state.json
+          git add data/patch_state.json data/spell_status.json data/changelog.json
           if git diff --cached --quiet; then
-            echo "Spell file version unchanged."
+            echo "Spell file version and last-checked date unchanged."
           else
-            git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Record the live spell file version after the update."
+            git commit --trailer "Co-authored-by: Cursor <cursoragent@cursor.com>" -m "Record the live spell file check."
             git push origin HEAD
           fi

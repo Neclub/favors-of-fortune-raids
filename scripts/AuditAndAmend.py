@@ -30,6 +30,7 @@ import forum_writeup
 from apply_spell_exclusions import main as apply_exclusions
 from build_site_data import load_exclusions
 from build_spreadsheet import OUT as WORKBOOK, SLOT_RE, cell_text, flatten, main as build_workbook, spell_details
+from spell_changelog import CHANGELOG_PATH, STATUS_PATH, record_spell_changes
 from spell_notes import (
     FORUM_LINE_CORRECTIONS,
     HEADING_RENAMES,
@@ -1334,6 +1335,10 @@ def backup_site():
     dest = BACKUP_DIR / stamp
     dest.mkdir(parents=True)
     shutil.copy2(RAIDS_PATH, dest / "raids.json")
+    if CHANGELOG_PATH.is_file():
+        shutil.copy2(CHANGELOG_PATH, dest / CHANGELOG_PATH.name)
+    if STATUS_PATH.is_file():
+        shutil.copy2(STATUS_PATH, dest / STATUS_PATH.name)
     if WORKBOOK.is_file():
         shutil.copy2(WORKBOOK, dest / WORKBOOK.name)
     if WORD_DOC.is_file():
@@ -1351,6 +1356,12 @@ def backups():
 
 def restore_backup(folder):
     shutil.copy2(folder / "raids.json", RAIDS_PATH)
+    saved_changelog = folder / CHANGELOG_PATH.name
+    if saved_changelog.is_file():
+        shutil.copy2(saved_changelog, CHANGELOG_PATH)
+    saved_status = folder / STATUS_PATH.name
+    if saved_status.is_file():
+        shutil.copy2(saved_status, STATUS_PATH)
     saved_book = folder / WORKBOOK.name
     if saved_book.is_file():
         WORKBOOK.parent.mkdir(parents=True, exist_ok=True)
@@ -1393,6 +1404,8 @@ def publish():
         "add",
         "--",
         "data/raids.json",
+        "data/changelog.json",
+        "data/spell_status.json",
         "Info/FoF_Raid_Spells.xlsx",
         "Info/FoF_Raid_Mechanics.docx",
         "Info/NonFoF_RaidSpells.txt",
@@ -1408,6 +1421,8 @@ def publish():
         "scripts/sync_word_effects.py",
         "scripts/apply_spell_exclusions.py",
         "scripts/spell_notes.py",
+        "scripts/spell_changelog.py",
+        "scripts/build_spreadsheet.py",
         "css/site.css",
         "index.html",
     )
@@ -1449,6 +1464,7 @@ def audit(session, spells_only=False, publish_changes=False):
     else:
         names, forum_changes, staff_notes = audit_forums(session, data, log)
     spell_changes = audit_spells(session, data, names, log, staff_notes)
+    recorded = record_spell_changes(spell_changes)
     changed = bool(forum_changes or spell_changes)
     log.append("")
     if changed:
@@ -1460,17 +1476,20 @@ def audit(session, spells_only=False, publish_changes=False):
         console("Updating the Word writeup...")
         sync_word()
         log.append("Updated the webpage data, spreadsheet, and Word writeup.")
+        if recorded:
+            log.append("Recorded the spell-data changes in the changelog.")
         if not publish_changes:
             log.append(f"Backup: {backup}")
             log.append("Run RestoreBackup.bat to put the site back to this backup.")
     else:
         shutil.rmtree(backup, ignore_errors=True)
         log.append("No changes. The webpage and spreadsheet were left as they were.")
+        log.append("Updated the last-checked date.")
     path = write_log(log)
     console("")
     console("\n".join(log))
     console(f"\nLog: {path}")
-    if changed and (publish_changes or ask_yes("Publish these changes to GitHub? (Y/N) ")):
+    if publish_changes or (changed and ask_yes("Publish these changes to GitHub? (Y/N) ")):
         return publish()
     if changed:
         console("The changes are saved on this computer. They were not published.")
